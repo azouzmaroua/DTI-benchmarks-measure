@@ -1,0 +1,16 @@
+{
+  "source_file": "paper\\reviews\\ars_conclusion_2026-11-02\\inputs\\supplied_review.txt",
+  "source_sha256": "3dc4a246c21b96b866a14255ea2c501676f844bdd0453e57a0ce356b0e9efdd9",
+  "source_kind": "retained historical manuscript/review summary, not original per-simulation output",
+  "exact_excerpt": "y the six comparator sign changes from the corrected summaries, but the exact within-drug metrics and L2 constancy need to be reproducible from the score files and endpoint-generation code described in the manuscript.\n\nThis does not mean those outputs are wrong; it means the supplementary archive is essential evidence, not an optional convenience.\n\n# 8. Statistical analysis and interpretation\n\nI strongly support the decision not to report calibrated confidence intervals or significance tests from the failed bootstrap procedure.\n\nYou disclose that the two-way hierarchical bootstrap produced nominal interval coverage of 199/200 simulations, or 0.995, outside the declared 0.90\u20130.98 calibration band. You also correctly note that this does not discredit bootstrap procedures generally.\n\nA few refinements are needed.\n\n### First: identify the nominal interval level\n\nState whether the calibration target was a 95% interval and explain briefly how the simulation was constructed.\n\n### Second: distinguish seed variation from inferential uncertainty\n\nYour five seeds reflect split construction and model-fitting stochasticity together. They do not represent five independent biological datasets.\n\nIt is acceptable to report:\n\n- mean AUROC;\n- sample SD;\n- minimum and maximum;\n- seed-level direction",
+  "nominal_interval_level": 0.95,
+  "reported_covered": 199,
+  "reported_simulations": 200,
+  "reported_coverage": 0.995,
+  "declared_acceptance_band": [
+    0.9,
+    0.98
+  ],
+  "original_standalone_calibration_artifact_in_package": false,
+  "inference_status": "no validated confidence conclusions; reported calibration history is not a new calibration run"
+}

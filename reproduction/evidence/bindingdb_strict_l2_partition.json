@@ -1,0 +1,292 @@
+{
+  "archive": "JBI_DTI_Replay_2026-11-09_v2.zip",
+  "archive_sha256": "d1548c28020b5ca4e863280613357471aeb9058c47b29d09c3245ab7a77b9652",
+  "numpy_version": "2.3.5",
+  "design": "Fixed BindingDB cold-target test rows, test labels, and strict L2 scores.",
+  "classification": "Same-drug pairs form a separate class. Across-drug pairs are classified by the number of eligible endpoint drugs. Eligibility requires both observed test labels within the drug and split.",
+  "signed_contribution": "(wins + 0.5 * ties - 0.5 * class pair count) / full pooled pair count",
+  "aggregation": "Compute each fraction or contribution within a split, then give each split equal weight. Drug\u2013split support counts sum over splits.",
+  "split_results": [
+    {
+      "seed": 0,
+      "full_pooled_auroc": 0.7959466307612724,
+      "eligible_pooled_auroc": 0.5545848467857927,
+      "test_rows": 5408,
+      "eligible_drug_groups": 437,
+      "groups_with_at_least_two_per_label": 23,
+      "rows_in_groups_with_at_least_two_per_label": 137,
+      "pairs_in_groups_with_at_least_two_per_label": 233,
+      "all_same_drug_pairs": 836,
+      "full_pooled_pairs": 6644127,
+      "pair_classes": {
+        "same_drug": {
+          "pairs": 836,
+          "wins": 0,
+          "ties": 836,
+          "pair_share": 0.0001258254094179717,
+          "signed_contribution": 0.0
+        },
+        "both_eligible": {
+          "pairs": 327332,
+          "wins": 175274,
+          "ties": 12610,
+          "pair_share": 0.049266367123927644,
+          "signed_contribution": 0.002696065261847042
+        },
+        "one_eligible": {
+          "pairs": 2351334,
+          "wins": 1680651,
+          "ties": 89685,
+          "pair_share": 0.35389660673253237,
+          "signed_contribution": 0.08275376132936652
+        },
+        "neither_eligible": {
+          "pairs": 3964625,
+          "wins": 3316064,
+          "ties": 129632,
+          "pair_share": 0.596711200734122,
+          "signed_contribution": 0.21049680417005875
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "full_pooled_auroc": 0.8264753961634695,
+      "eligible_pooled_auroc": 0.49011497530188725,
+      "test_rows": 4650,
+      "eligible_drug_groups": 489,
+      "groups_with_at_least_two_per_label": 2,
+      "rows_in_groups_with_at_least_two_per_label": 9,
+      "pairs_in_groups_with_at_least_two_per_label": 10,
+      "all_same_drug_pairs": 533,
+      "full_pooled_pairs": 5245625,
+      "pair_classes": {
+        "same_drug": {
+          "pairs": 533,
+          "wins": 0,
+          "ties": 533,
+          "pair_share": 0.00010160848325985941,
+          "signed_contribution": 0.0
+        },
+        "both_eligible": {
+          "pairs": 259001,
+          "wins": 78555,
+          "ties": 96760,
+          "pair_share": 0.04937466936732992,
+          "signed_contribution": -0.0004890742285237698
+        },
+        "one_eligible": {
+          "pairs": 1856107,
+          "wins": 1350360,
+          "ties": 129045,
+          "pair_share": 0.35383905635648755,
+          "signed_contribution": 0.09280667222685571
+        },
+        "neither_eligible": {
+          "pairs": 3129984,
+          "wins": 2772986,
+          "ties": 40620,
+          "pair_share": 0.5966846657929227,
+          "signed_contribution": 0.23415779816513763
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "full_pooled_auroc": 0.7622157694289623,
+      "eligible_pooled_auroc": 0.5355390521224601,
+      "test_rows": 5574,
+      "eligible_drug_groups": 474,
+      "groups_with_at_least_two_per_label": 10,
+      "rows_in_groups_with_at_least_two_per_label": 67,
+      "pairs_in_groups_with_at_least_two_per_label": 101,
+      "all_same_drug_pairs": 693,
+      "full_pooled_pairs": 6753320,
+      "pair_classes": {
+        "same_drug": {
+          "pairs": 693,
+          "wins": 0,
+          "ties": 693,
+          "pair_share": 0.00010261619470127285,
+          "signed_contribution": 0.0
+        },
+        "both_eligible": {
+          "pairs": 313989,
+          "wins": 159961,
+          "ties": 16434,
+          "pair_share": 0.04649402071869836,
+          "signed_contribution": 0.0016560003079966593
+        },
+        "one_eligible": {
+          "pairs": 2451094,
+          "wins": 1561214,
+          "ties": 137804,
+          "pair_share": 0.36294652111850173,
+          "signed_contribution": 0.059906682935208164
+        },
+        "neither_eligible": {
+          "pairs": 3987544,
+          "wins": 3269264,
+          "ties": 159165,
+          "pair_share": 0.5904568419680987,
+          "signed_contribution": 0.20065308618575753
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "full_pooled_auroc": 0.806737897172863,
+      "eligible_pooled_auroc": 0.5413923617652017,
+      "test_rows": 5755,
+      "eligible_drug_groups": 532,
+      "groups_with_at_least_two_per_label": 10,
+      "rows_in_groups_with_at_least_two_per_label": 56,
+      "pairs_in_groups_with_at_least_two_per_label": 72,
+      "all_same_drug_pairs": 770,
+      "full_pooled_pairs": 7517004,
+      "pair_classes": {
+        "same_drug": {
+          "pairs": 770,
+          "wins": 0,
+          "ties": 770,
+          "pair_share": 0.00010243442733301725,
+          "signed_contribution": 0.0
+        },
+        "both_eligible": {
+          "pairs": 402674,
+          "wins": 196270,
+          "ties": 43533,
+          "pair_share": 0.053568416353110895,
+          "signed_contribution": 0.002221563271750288
+        },
+        "one_eligible": {
+          "pairs": 2759982,
+          "wins": 1921550,
+          "ties": 188521,
+          "pair_share": 0.36716516314212416,
+          "signed_contribution": 0.08458416411644852
+        },
+        "neither_eligible": {
+          "pairs": 4353578,
+          "wins": 3764886,
+          "ties": 130268,
+          "pair_share": 0.5791639860774319,
+          "signed_contribution": 0.2199321697846642
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "full_pooled_auroc": 0.8100726350391458,
+      "eligible_pooled_auroc": 0.5535368012815108,
+      "test_rows": 4650,
+      "eligible_drug_groups": 355,
+      "groups_with_at_least_two_per_label": 8,
+      "rows_in_groups_with_at_least_two_per_label": 42,
+      "pairs_in_groups_with_at_least_two_per_label": 59,
+      "all_same_drug_pairs": 485,
+      "full_pooled_pairs": 5402489,
+      "pair_classes": {
+        "same_drug": {
+          "pairs": 485,
+          "wins": 0,
+          "ties": 485,
+          "pair_share": 8.97734359107441e-05,
+          "signed_contribution": 0.0
+        },
+        "both_eligible": {
+          "pairs": 165569,
+          "wins": 75587,
+          "ties": 32175,
+          "pair_share": 0.030646800021249466,
+          "signed_contribution": 0.0016455378252505466
+        },
+        "one_eligible": {
+          "pairs": 1562935,
+          "wins": 1123389,
+          "ties": 51603,
+          "pair_share": 0.28929906196939964,
+          "signed_contribution": 0.06806547870805475
+        },
+        "neither_eligible": {
+          "pairs": 3673500,
+          "wins": 3075707,
+          "ties": 119188,
+          "pair_share": 0.6799643645734401,
+          "signed_contribution": 0.24036161850584054
+        }
+      }
+    }
+  ],
+  "summary": {
+    "full_pooled_auroc": {
+      "mean": 0.8002896657131426,
+      "min": 0.7622157694289623,
+      "max": 0.8264753961634695
+    },
+    "full_pooled_auroc_above_half": {
+      "mean": 0.3002896657131426,
+      "min": 0.2622157694289623,
+      "max": 0.32647539616346954
+    },
+    "eligible_pooled_auroc": {
+      "mean": 0.5350336074513705,
+      "min": 0.49011497530188725,
+      "max": 0.5545848467857927
+    },
+    "eligible_drug_split_groups": 2287,
+    "drug_split_groups_with_at_least_two_per_label": 53,
+    "pairs_in_groups_with_at_least_two_per_label": 475,
+    "all_same_drug_pairs": 3317,
+    "pair_classes": {
+      "same_drug": {
+        "pair_share": {
+          "mean": 0.00010445159012457306,
+          "min": 8.97734359107441e-05,
+          "max": 0.0001258254094179717
+        },
+        "signed_contribution": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "both_eligible": {
+        "pair_share": {
+          "mean": 0.045870054716863264,
+          "min": 0.030646800021249466,
+          "max": 0.053568416353110895
+        },
+        "signed_contribution": {
+          "mean": 0.0015460184876641531,
+          "min": -0.0004890742285237698,
+          "max": 0.002696065261847042
+        }
+      },
+      "one_eligible": {
+        "pair_share": {
+          "mean": 0.34542928186380906,
+          "min": 0.28929906196939964,
+          "max": 0.36716516314212416
+        },
+        "signed_contribution": {
+          "mean": 0.07762335186318672,
+          "min": 0.059906682935208164,
+          "max": 0.09280667222685571
+        }
+      },
+      "neither_eligible": {
+        "pair_share": {
+          "mean": 0.6085962118292031,
+          "min": 0.5791639860774319,
+          "max": 0.6799643645734401
+        },
+        "signed_contribution": {
+          "mean": 0.22112029536229172,
+          "min": 0.20065308618575753,
+          "max": 0.24036161850584054
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "scope": "Recovered pooled files and retained earlier local pools. Does not certify original ESM extraction settings or recreate a deleted complete-pool file.",
+  "records": [
+    {
+      "dataset": "human",
+      "n_sequences": 2001,
+      "dimension": 1280,
+      "recovered_npz_sha256": "ccddf8559aae5cdcc184224edd1467ee1b73214976d032e8dab17e73f16a498e",
+      "matches_fresh_execution_snapshot": true,
+      "finite_vectors": true,
+      "previous_pool_n": 2001,
+      "shared_n": 2001,
+      "shared_vectors_exact": true,
+      "recovered_only_n": 0,
+      "previous_only_n": 0,
+      "previous_npz_sha256": "ccddf8559aae5cdcc184224edd1467ee1b73214976d032e8dab17e73f16a498e"
+    },
+    {
+      "dataset": "celegans",
+      "n_sequences": 1875,
+      "dimension": 1280,
+      "recovered_npz_sha256": "8046665b90a1131b9ceb05ff7f415bb42c1cdcb7875f46bb6e013405c8a31d3e",
+      "matches_fresh_execution_snapshot": true,
+      "finite_vectors": true,
+      "previous_pool_n": 1867,
+      "shared_n": 1867,
+      "shared_vectors_exact": true,
+      "recovered_only_n": 8,
+      "previous_only_n": 0,
+      "previous_npz_sha256": "216b4e9ea60c26b7782b692c44e6da4bef90724c9e3fe9af64d62b155e0ff869"
+    },
+    {
+      "dataset": "biosnap",
+      "n_sequences": 2181,
+      "dimension": 1280,
+      "recovered_npz_sha256": "b4ae645dbe73ceba90d38c87371e44acecb970306a5624fdde322c025a2b6ee3",
+      "matches_fresh_execution_snapshot": true,
+      "finite_vectors": true,
+      "previous_pool_n": 2181,
+      "shared_n": 2181,
+      "shared_vectors_exact": true,
+      "recovered_only_n": 0,
+      "previous_only_n": 0,
+      "previous_npz_sha256": "b4ae645dbe73ceba90d38c87371e44acecb970306a5624fdde322c025a2b6ee3"
+    },
+    {
+      "dataset": "bindingdb",
+      "n_sequences": 2623,
+      "dimension": 1280,
+      "recovered_npz_sha256": "71f96b133c27b6589f9ac7b95b204aef5e7515e9ece88bc8d6240d54e6ef0c42",
+      "matches_fresh_execution_snapshot": true,
+      "finite_vectors": true,
+      "previous_pool_n": 2623,
+      "shared_n": 2623,
+      "shared_vectors_exact": true,
+      "recovered_only_n": 0,
+      "previous_only_n": 0,
+      "previous_npz_sha256": "71f96b133c27b6589f9ac7b95b204aef5e7515e9ece88bc8d6240d54e6ef0c42"
+    }
+  ]
+}

@@ -1,5 +1,12 @@
 # PharmUnit-DTI
 
+## Reproduce the benchmark audit
+
+The evidence package for *How test population and comparator choice affect
+drug–target interaction benchmarks* is in [`reproduction/`](reproduction/README.md).
+It includes the split fingerprints, reference-fit summaries, and commands to
+verify the results on a CPU with the archived predictions.
+
 **PharmUnit-DTI** is a cross-attention drug–target interaction (DTI) model and
 measurement study of four public benchmarks: Human, *C. elegans*, BioSNAP, and
 BindingDB.

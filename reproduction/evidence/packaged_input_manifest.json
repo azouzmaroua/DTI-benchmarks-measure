@@ -1,0 +1,80 @@
+{
+  "scope": "Exact plain input files added directly to the final ZIP; original files unchanged",
+  "files": [
+    {
+      "archive_member": "datasets/human/random/train.csv",
+      "bytes": 2792699,
+      "sha256": "51e78ef52bb872079d20b813aacea8649970efd32db0d853a2bdfc12913d300b"
+    },
+    {
+      "archive_member": "datasets/human/random/val.csv",
+      "bytes": 408477,
+      "sha256": "652584cf3fda217c7d730a9b6e9fa1bb46c8441626b72c3d980f5561e8f17a5c"
+    },
+    {
+      "archive_member": "datasets/human/random/test.csv",
+      "bytes": 807229,
+      "sha256": "b8d9664fc15e3bbc6abf6a82cc1e12ba512c33d31f06baf25b95786911d4f005"
+    },
+    {
+      "archive_member": "datasets/celegans/random/train.csv",
+      "bytes": 3020383,
+      "sha256": "cbfd0b870ba0ae2745fd57e5478c330b4da9128efcad94f7b10f2b904f53354f"
+    },
+    {
+      "archive_member": "datasets/celegans/random/val.csv",
+      "bytes": 417575,
+      "sha256": "c731afe3f716ea4aefcd12e65a1bbb637be830df9b8c961d86c4b21d692691c3"
+    },
+    {
+      "archive_member": "datasets/celegans/random/test.csv",
+      "bytes": 399965,
+      "sha256": "e1e18cca6dfe7987a88223f90f69b8c7a0403c5a6d467cd6dc296d096d530d78"
+    },
+    {
+      "archive_member": "datasets/biosnap/random/train.csv",
+      "bytes": 11733253,
+      "sha256": "b8e2b46e49767522f7bdce69cfda9ae60e1e2806a1fc1810300a01c1b109040b"
+    },
+    {
+      "archive_member": "datasets/biosnap/random/val.csv",
+      "bytes": 1689864,
+      "sha256": "9bb93a08f6f726fd4414f2e0d968d0623b931ca6210eeaac6aeb2ea5a9a57696"
+    },
+    {
+      "archive_member": "datasets/biosnap/random/test.csv",
+      "bytes": 3403151,
+      "sha256": "27cd0e8fce7225540a5fda9744b8990ffc60b2c0bec206b4b33255026b08b6d1"
+    },
+    {
+      "archive_member": "datasets/bindingdb/random/train.csv",
+      "bytes": 25969893,
+      "sha256": "086c75f1f08915c3386b33a506e014e484a254dc142965870f8cf9545159b91d"
+    },
+    {
+      "archive_member": "datasets/bindingdb/random/val.csv",
+      "bytes": 3703661,
+      "sha256": "03a1ea71d3db5293f2af00c90860ae2e6c628b8503f6ea4fcd7807e00f1782f7"
+    },
+    {
+      "archive_member": "datasets/bindingdb/random/test.csv",
+      "bytes": 7448096,
+      "sha256": "6c4b810ae1fb91b1f2f497fa898d336d9c775bab0671ebb0f42cf66c2ad8ad67"
+    },
+    {
+      "archive_member": "data_raw/Human_train.txt",
+      "bytes": 3638836,
+      "sha256": "4824a06267dbea225916aca8239eca5b7f680a7214e791dae0a7847df51cba2d"
+    },
+    {
+      "archive_member": "data_raw/Human_val.txt",
+      "bytes": 436891,
+      "sha256": "181b7c6e3aa9bd237371c387824b2ee33e9a359dacd4bce29b4a19273d893c82"
+    },
+    {
+      "archive_member": "data_raw/Human_test.txt",
+      "bytes": 434929,
+      "sha256": "67ea27a0257eac116ec671a0e70f8987cac0396a1ad56421ef0351855e7f7095"
+    }
+  ]
+}

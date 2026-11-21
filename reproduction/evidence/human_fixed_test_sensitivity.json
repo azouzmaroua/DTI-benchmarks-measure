@@ -1,0 +1,585 @@
+{
+  "scope": "Fixed test partitions and saved scores. No split regeneration or model refitting.",
+  "csv_only_negative_pairs": 43,
+  "matched_seeds": [
+    0,
+    4
+  ],
+  "matched_full_pooled_means": {
+    "original": {
+      "L2_historical": 0.9480564866034635,
+      "L2_strict": 0.9483117418587188,
+      "lr": 0.894203330691179,
+      "gbt": 0.9587517594230694,
+      "esm_mlp": 0.9503127357817637,
+      "DrugBAN": 0.9470399421777609,
+      "MolTrans": 0.9726678734369902
+    },
+    "after_test_row_exclusion": {
+      "L2_historical": 0.9480234733025616,
+      "L2_strict": 0.948282225205149,
+      "lr": 0.895032936079375,
+      "gbt": 0.9585516991266437,
+      "esm_mlp": 0.9503472170603985,
+      "DrugBAN": 0.9468239043209201,
+      "MolTrans": 0.9725012886341255
+    }
+  },
+  "splits": [
+    {
+      "seed": 0,
+      "csv_only_negative_test_rows": 3,
+      "csv_only_negative_eligible_rows": 0,
+      "original": {
+        "test_rows": 522,
+        "test_drugs": 405,
+        "eligible_rows": 2,
+        "eligible_row_fraction": 0.0038314176245210726,
+        "eligible_drugs": 1,
+        "eligible_drug_fraction": 0.0024691358024691358,
+        "within_drug_comparisons": 1,
+        "endpoints": {
+          "lr": {
+            "pooled": 0.9038588588588589,
+            "eligible_pooled": 0.0,
+            "within_macro": 0.0,
+            "within_pair_weighted": 0.0
+          },
+          "gbt": {
+            "pooled": 0.9806756756756757,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "esm_mlp": {
+            "pooled": 0.9745045045045045,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "DrugBAN": {
+            "pooled": 0.9666516516516517,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "MolTrans": {
+            "pooled": 0.9782132132132132,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "L2_historical": {
+            "pooled": 0.9419519519519519,
+            "eligible_pooled": 0.5,
+            "within_macro": 0.5,
+            "within_pair_weighted": 0.5
+          },
+          "L2_strict": {
+            "pooled": 0.9424624624624625,
+            "eligible_pooled": 0.5,
+            "within_macro": 0.5,
+            "within_pair_weighted": 0.5
+          }
+        }
+      },
+      "after_test_row_exclusion": {
+        "test_rows": 519,
+        "test_drugs": 402,
+        "eligible_rows": 2,
+        "eligible_row_fraction": 0.0038535645472061657,
+        "eligible_drugs": 1,
+        "eligible_drug_fraction": 0.0024875621890547263,
+        "within_drug_comparisons": 1,
+        "endpoints": {
+          "lr": {
+            "pooled": 0.9054185692541857,
+            "eligible_pooled": 0.0,
+            "within_macro": 0.0,
+            "within_pair_weighted": 0.0
+          },
+          "gbt": {
+            "pooled": 0.9804718417047185,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "esm_mlp": {
+            "pooled": 0.9746118721461188,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "DrugBAN": {
+            "pooled": 0.9663470319634703,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "MolTrans": {
+            "pooled": 0.9780060882800609,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "L2_historical": {
+            "pooled": 0.9421156773211568,
+            "eligible_pooled": 0.5,
+            "within_macro": 0.5,
+            "within_pair_weighted": 0.5
+          },
+          "L2_strict": {
+            "pooled": 0.9426331811263318,
+            "eligible_pooled": 0.5,
+            "within_macro": 0.5,
+            "within_pair_weighted": 0.5
+          }
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "csv_only_negative_test_rows": 7,
+      "csv_only_negative_eligible_rows": 0,
+      "original": {
+        "test_rows": 640,
+        "test_drugs": 501,
+        "eligible_rows": 0,
+        "eligible_row_fraction": 0.0,
+        "eligible_drugs": 0,
+        "eligible_drug_fraction": 0.0,
+        "within_drug_comparisons": 0,
+        "endpoints": {
+          "lr": {
+            "pooled": 0.8827844496719078,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "gbt": {
+            "pooled": 0.9293570219966159,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "esm_mlp": {
+            "pooled": 0.9050596343526887,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "DrugBAN": {
+            "pooled": 0.9282736989806446,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "MolTrans": {
+            "pooled": 0.94908381824935,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_historical": {
+            "pooled": 0.9360891007387231,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_strict": {
+            "pooled": 0.9373787709958318,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          }
+        }
+      },
+      "after_test_row_exclusion": {
+        "test_rows": 633,
+        "test_drugs": 495,
+        "eligible_rows": 0,
+        "eligible_row_fraction": 0.0,
+        "eligible_drugs": 0,
+        "eligible_drug_fraction": 0.0,
+        "within_drug_comparisons": 0,
+        "endpoints": {
+          "lr": {
+            "pooled": 0.8832062351631268,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "gbt": {
+            "pooled": 0.9285834331211529,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "esm_mlp": {
+            "pooled": 0.9060734018192895,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "DrugBAN": {
+            "pooled": 0.926986828007815,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "MolTrans": {
+            "pooled": 0.9485725089809037,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_historical": {
+            "pooled": 0.9359152118652969,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_strict": {
+            "pooled": 0.9371966975483709,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          }
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "csv_only_negative_test_rows": 9,
+      "csv_only_negative_eligible_rows": 0,
+      "original": {
+        "test_rows": 643,
+        "test_drugs": 483,
+        "eligible_rows": 0,
+        "eligible_row_fraction": 0.0,
+        "eligible_drugs": 0,
+        "eligible_drug_fraction": 0.0,
+        "within_drug_comparisons": 0,
+        "endpoints": {
+          "lr": {
+            "pooled": 0.9039195831487459,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "gbt": {
+            "pooled": 0.9655823471088327,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "esm_mlp": {
+            "pooled": 0.9044997152078982,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "DrugBAN": {
+            "pooled": 0.9349302786743455,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "MolTrans": {
+            "pooled": 0.9676813703774023,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_historical": {
+            "pooled": 0.9578665907221062,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_strict": {
+            "pooled": 0.9578665907221062,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          }
+        }
+      },
+      "after_test_row_exclusion": {
+        "test_rows": 634,
+        "test_drugs": 474,
+        "eligible_rows": 0,
+        "eligible_row_fraction": 0.0,
+        "eligible_drugs": 0,
+        "eligible_drug_fraction": 0.0,
+        "within_drug_comparisons": 0,
+        "endpoints": {
+          "lr": {
+            "pooled": 0.9042320340719177,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "gbt": {
+            "pooled": 0.9648498571351556,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "esm_mlp": {
+            "pooled": 0.9050299207504447,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "DrugBAN": {
+            "pooled": 0.9337646234298345,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "MolTrans": {
+            "pooled": 0.967265081675562,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_historical": {
+            "pooled": 0.9582187719014502,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_strict": {
+            "pooled": 0.9582187719014502,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          }
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "csv_only_negative_test_rows": 2,
+      "csv_only_negative_eligible_rows": 0,
+      "original": {
+        "test_rows": 582,
+        "test_drugs": 493,
+        "eligible_rows": 0,
+        "eligible_row_fraction": 0.0,
+        "eligible_drugs": 0,
+        "eligible_drug_fraction": 0.0,
+        "within_drug_comparisons": 0,
+        "endpoints": {
+          "lr": {
+            "pooled": 0.874987974987975,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "gbt": {
+            "pooled": 0.8557599807599807,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "esm_mlp": {
+            "pooled": 0.8645382395382395,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "DrugBAN": {
+            "pooled": 0.9088864838864839,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "MolTrans": {
+            "pooled": 0.9213203463203463,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_historical": {
+            "pooled": 0.9268698893698893,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_strict": {
+            "pooled": 0.9268217893217893,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          }
+        }
+      },
+      "after_test_row_exclusion": {
+        "test_rows": 580,
+        "test_drugs": 491,
+        "eligible_rows": 0,
+        "eligible_row_fraction": 0.0,
+        "eligible_drugs": 0,
+        "eligible_drug_fraction": 0.0,
+        "within_drug_comparisons": 0,
+        "endpoints": {
+          "lr": {
+            "pooled": 0.8754909090909091,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "gbt": {
+            "pooled": 0.855030303030303,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "esm_mlp": {
+            "pooled": 0.864,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "DrugBAN": {
+            "pooled": 0.9082060606060606,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "MolTrans": {
+            "pooled": 0.9208848484848485,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_historical": {
+            "pooled": 0.9263515151515151,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          },
+          "L2_strict": {
+            "pooled": 0.9263030303030303,
+            "eligible_pooled": null,
+            "within_macro": null,
+            "within_pair_weighted": null
+          }
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "csv_only_negative_test_rows": 2,
+      "csv_only_negative_eligible_rows": 0,
+      "original": {
+        "test_rows": 633,
+        "test_drugs": 467,
+        "eligible_rows": 2,
+        "eligible_row_fraction": 0.00315955766192733,
+        "eligible_drugs": 1,
+        "eligible_drug_fraction": 0.0021413276231263384,
+        "within_drug_comparisons": 1,
+        "endpoints": {
+          "lr": {
+            "pooled": 0.8845478025234991,
+            "eligible_pooled": 0.0,
+            "within_macro": 0.0,
+            "within_pair_weighted": 0.0
+          },
+          "gbt": {
+            "pooled": 0.9368278431704632,
+            "eligible_pooled": 0.0,
+            "within_macro": 0.0,
+            "within_pair_weighted": 0.0
+          },
+          "esm_mlp": {
+            "pooled": 0.9261209670590228,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "DrugBAN": {
+            "pooled": 0.92742823270387,
+            "eligible_pooled": 0.0,
+            "within_macro": 0.0,
+            "within_pair_weighted": 0.0
+          },
+          "MolTrans": {
+            "pooled": 0.9671225336607672,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "L2_historical": {
+            "pooled": 0.954161021254975,
+            "eligible_pooled": 0.5,
+            "within_macro": 0.5,
+            "within_pair_weighted": 0.5
+          },
+          "L2_strict": {
+            "pooled": 0.954161021254975,
+            "eligible_pooled": 0.5,
+            "within_macro": 0.5,
+            "within_pair_weighted": 0.5
+          }
+        }
+      },
+      "after_test_row_exclusion": {
+        "test_rows": 631,
+        "test_drugs": 465,
+        "eligible_rows": 2,
+        "eligible_row_fraction": 0.003169572107765452,
+        "eligible_drugs": 1,
+        "eligible_drug_fraction": 0.002150537634408602,
+        "within_drug_comparisons": 1,
+        "endpoints": {
+          "lr": {
+            "pooled": 0.8846473029045643,
+            "eligible_pooled": 0.0,
+            "within_macro": 0.0,
+            "within_pair_weighted": 0.0
+          },
+          "gbt": {
+            "pooled": 0.936631556548569,
+            "eligible_pooled": 0.0,
+            "within_macro": 0.0,
+            "within_pair_weighted": 0.0
+          },
+          "esm_mlp": {
+            "pooled": 0.9260825619746782,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "DrugBAN": {
+            "pooled": 0.9273007766783701,
+            "eligible_pooled": 0.0,
+            "within_macro": 0.0,
+            "within_pair_weighted": 0.0
+          },
+          "MolTrans": {
+            "pooled": 0.9669964889881902,
+            "eligible_pooled": 1.0,
+            "within_macro": 1.0,
+            "within_pair_weighted": 1.0
+          },
+          "L2_historical": {
+            "pooled": 0.9539312692839664,
+            "eligible_pooled": 0.5,
+            "within_macro": 0.5,
+            "within_pair_weighted": 0.5
+          },
+          "L2_strict": {
+            "pooled": 0.9539312692839664,
+            "eligible_pooled": 0.5,
+            "within_macro": 0.5,
+            "within_pair_weighted": 0.5
+          }
+        }
+      }
+    }
+  ]
+}

@@ -38,3 +38,8 @@ desktop.ini
 .DS_Store
 .vscode/
 .idea/
+
+# Local outputs from the benchmark audit replay.
+reproduction/replay-output/
+reproduction/evidence/scores/
+reproduction/evidence/refits/scores/

@@ -1,0 +1,7 @@
+model,evidence_cohort,reported_cells,complete_five_seed_packed_cells,four_seed_packed_cells,summary_only_cells_in_portable_release,packed_prediction_sets
+LR,regenerated CPU,16,16,0,0,80
+GBT,regenerated CPU,16,16,0,0,80
+ESM-MLP,regenerated CPU,16,16,0,0,80
+DrugBAN,retained external,16,16,0,0,80
+MolTrans,retained external,16,7,1,8,39
+PharmUnit-DTI,historical scalar,16,0,0,16,0

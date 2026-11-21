@@ -1,0 +1,20 @@
+{
+  "recovered_source_git_blob": "1a457e8f17f4c6334e49f4bdfd124276a77b43ce",
+  "recovered_source_sha256": "e0666128f26e7865b01ac7ea90fd3f9bd2ebb100f63806b2d1a9be41909d728b",
+  "environment": {
+    "python": "3.13.7",
+    "numpy": "2.3.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit_learn": "1.7.2",
+    "numerical_threads_per_job": 1
+  },
+  "historical_fit": "Recovered L2 function, including full outer-training prior for unseen inner-holdout entities.",
+  "strict_fit": "Same estimator and folds, with inner-fitting-partition prior for unseen inner-holdout entities.",
+  "splits_with_verified_membership_and_ordered_test_rows": 80,
+  "historical_splits_with_exact_archived_float32_scores": 80,
+  "historical_max_absolute_archived_auroc_error": {
+    "validation": 0.0,
+    "test": 0.0
+  }
+}

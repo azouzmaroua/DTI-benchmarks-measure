@@ -1,0 +1,694 @@
+{
+  "coverage": {
+    "lr": 80,
+    "gbt": 80,
+    "esm_mlp": 80,
+    "DrugBAN": 80,
+    "MolTrans": 39
+  },
+  "files": {
+    "human_random_s0.npz": {
+      "DrugBAN_prediction_sha256": "1d6b13c6b1837e71f905f9018941c4afaf51356b72815d1fb68423d4fc3e385c",
+      "reference_score_sha256": "0c21f0b887f5439b6c1cb3e27ed8a4d786e049ed2440f20ce66c3905e79f39d2",
+      "lr_prediction_sha256": "ec3d4cee68777cf573b290f9358a7e3f684949bb45d6382080ac1b7a8354cb95",
+      "gbt_prediction_sha256": "76097d2d077eebd1848310005eb7c4ee4047e42e9c1136b46b691671798d6f81",
+      "esm_mlp_prediction_sha256": "5844c18ed68b7e97e72c50970a26434f4b3b74e5bf16f8b333fc5267dc8fc471",
+      "MolTrans_prediction_sha256": "4bc473c53f669e49f75a6f0601f2bcc951ad2fba440e0661806bc2c1dbbfd0d3",
+      "packed_sha256": "8f6d3573c3e381826d250a01b267bc5da1acdc4c56de2b021f4a1075e3c6de3f"
+    },
+    "human_random_s1.npz": {
+      "DrugBAN_prediction_sha256": "6908196c5d3c30b70572623bf8fa91b32f3ff720c8e1561fba542fd7da0f7a9f",
+      "reference_score_sha256": "4f92401985127ce37bca6f66cbe4d744b779a08408b6e533f5f35bbc3d079930",
+      "lr_prediction_sha256": "0b06a3b57bad36802cdfcef4350e277dae34d71454f5c45c72c642507d8f514e",
+      "gbt_prediction_sha256": "f943b99a4b9a92a9699091aff6ec2494ba6e1fc9eea6e877d0e26cbb380f16b9",
+      "esm_mlp_prediction_sha256": "55adfd5157dddb9096ef9e52101adbf83ae29b3b9478d3c52ec2ac3244a242a5",
+      "MolTrans_prediction_sha256": "ef01894bd3187321447236e3e416e41fab9b089b581398d7a4b433b831525546",
+      "packed_sha256": "91389fc13a538ff48d4cd9932e00f2ac278631efad4e875e9eb79ee2ce2510a3"
+    },
+    "human_random_s2.npz": {
+      "DrugBAN_prediction_sha256": "dfd672a553f907bac115806431eca4d11782ee285784882d7de8bc2b1b4d09dd",
+      "reference_score_sha256": "1de0546f72ff64477e1f20c00454713134dc42981b4afcd22be2b8fde9a47379",
+      "lr_prediction_sha256": "c136d43a3ac77ef7ac10daa8c839f8d22f84fe5f74570b9e503a34ae0707de07",
+      "gbt_prediction_sha256": "f522be6e022401ec5e79628d455ccc6e49b2d5b96a977eb33f522619418a8a7d",
+      "esm_mlp_prediction_sha256": "e233d0cd60bb1a0cc6e46b070282619a27f3765aea323f15bf7e2b1c2442c387",
+      "MolTrans_prediction_sha256": "cf4b85f9994d22020fe7b7444f8d92aa143b1b90160cd940ff2249fd9d1faee1",
+      "packed_sha256": "ba73f4a64bde64527d830594c29c61594f5be57f73762ad3996f96b0b40a14ac"
+    },
+    "human_random_s3.npz": {
+      "DrugBAN_prediction_sha256": "4f4b7185f14ab38ae1e68bd4154d70a89c5597631dac4bebf5c2da5f745598eb",
+      "reference_score_sha256": "2bd1a2fddd6680ae8aab7077a6116640d0d74269166c6c9d778e4b8b59c0b9c2",
+      "lr_prediction_sha256": "ac7762c7746fd4a997bded32be50e5226999cc73f96141076cb3eaf30a7e4ed7",
+      "gbt_prediction_sha256": "b34f84beb7c7bcaebd3bd748fa18de286710342487309867972179a22dd2367d",
+      "esm_mlp_prediction_sha256": "f1355e407eb20acd98ee0f8c75ed6e9555b6bc59e92044c4f0ccae7ec31861a1",
+      "MolTrans_prediction_sha256": "4666d0cb7e4b7810183d61b5a4c5386293351090b0cdfee91d05b1b36985e7f8",
+      "packed_sha256": "8b2f5b344e6d179d9e6538b4b1b2e7668dda61b72c74a260716971f08fdf6ce2"
+    },
+    "human_random_s4.npz": {
+      "DrugBAN_prediction_sha256": "a0ebb843788201da2d4add6bc087e897505e721c42d558c4e6dcd8708286c6fe",
+      "reference_score_sha256": "cbef2641781004a6808480a5d51ef8756e37104947ac3ac9f613961c56729792",
+      "lr_prediction_sha256": "2a0cfbdf20646323b4b3bf5f365afab708a662b0b374075365ce981dcf7d4743",
+      "gbt_prediction_sha256": "6a34ad841edc863bd1ee2e830355fa7eb22b6fb01f4823de84e9ff3ea059ff22",
+      "esm_mlp_prediction_sha256": "24dbb1743aeb3ce2cd521670257e4b23587e3db83c79314230643ee178b0f3ed",
+      "MolTrans_prediction_sha256": "643fb4ba7d2489c2a99ffb68d07f43dd225abdbabf30fa16fd9a4892f68bcb17",
+      "packed_sha256": "2d2d8b3f088d63e2dfb1c4982a34d3bf85bfeaceb1451d111020958728351ac9"
+    },
+    "human_cold_drug_s0.npz": {
+      "DrugBAN_prediction_sha256": "3944a78340de35b04088836ad339df1ca51aacbd3ddf1e2aebc16c2834f60892",
+      "reference_score_sha256": "daefd1c509bc0b1d4729247e4aec62927ea9200f6f14c94d03014d2c54bee57b",
+      "lr_prediction_sha256": "a771fee84bb40785b0e5a99db233c31179d6bba5b9441210ba684d859f9093c5",
+      "gbt_prediction_sha256": "572fd92def7eec3d860398dc6561d0207c3a97ae37394e03960d8364dbf322a3",
+      "esm_mlp_prediction_sha256": "0bee8f169191d6e73d6a2ad468800ce5677a6ea861fc457c605c6e31ed161f95",
+      "packed_sha256": "88b0270d6b46570dfb54454abd877d2f39dcc63f7821b52431b802cae39ed253"
+    },
+    "human_cold_drug_s1.npz": {
+      "DrugBAN_prediction_sha256": "d9f31c21e14b965d2e1c3daccbdf47c0667aaab5b53fea56bf4d3549a5a0e57d",
+      "reference_score_sha256": "131250629cfaadb9e0e8444d938d68bbf0a9ab8127899e6e38e0ebabc81c205d",
+      "lr_prediction_sha256": "d2f4586200eb7f6a05e781bf381f63598af169bd293ae7bec2ec400bf7b5cc52",
+      "gbt_prediction_sha256": "e0ba35304f448585b0c057f25eae1d733e4ad34d6df2437a1d579a4370116a6a",
+      "esm_mlp_prediction_sha256": "46065cbc071fd43008fbed23aff72f775bb164b5f1e82a0bd19cb12ba7e33b3b",
+      "packed_sha256": "916f9a67e3a54013e152924140a17dd1c86e9c246fc96a0b97e00ea81f8c2eb4"
+    },
+    "human_cold_drug_s2.npz": {
+      "DrugBAN_prediction_sha256": "7224c540bd94c94ea7a9b6a19cdb7e5bcfa2c20698daf2ea8c160ed269f5419c",
+      "reference_score_sha256": "ef14fb48a5c0461ba6f8b53e4946b944f8eba2336288903341095cc019afeab0",
+      "lr_prediction_sha256": "b55e752cf6c38c1859c3369d14edc3d274ecf758dcd1f62f38d321e0e046ffe2",
+      "gbt_prediction_sha256": "33066a14ee3e6f3f0287f064bbc2442c212d10748c0d781e2cbfada617671330",
+      "esm_mlp_prediction_sha256": "9b311c4fd6cc9404df644d055905a9155b05f7c14a8fdb9bae0e1cb0e806f0d9",
+      "packed_sha256": "a5edb4bb85ab3dcdf49d6e037f5d0eda396c1c68b890934a47c3adb7e7d67e4c"
+    },
+    "human_cold_drug_s3.npz": {
+      "DrugBAN_prediction_sha256": "3c167156133e9a523394005a51104bd23a8d61e9c193d058778021aeb4551a0b",
+      "reference_score_sha256": "ec40cad525c98e9a10a7ff5160a8286b0f05382eed23fa7c396e490d1cc9c10c",
+      "lr_prediction_sha256": "38d00cc3bea09750e020d69b0e7d4b2e6f79dc4b97ef2e65573aad728ecdbaae",
+      "gbt_prediction_sha256": "d6723457ea4bb3d6cdd123cfc6a9ffb2d10f193624560a0c5233675e58e6e830",
+      "esm_mlp_prediction_sha256": "e4efe683619cfa92e0837f20fd1c70c731f121a3fb6d458308217ddf243a8756",
+      "packed_sha256": "77ddc68ba01d16a485c1699dfcc0a66a0a0ca7e30ecc787817ebd8ecf430d67a"
+    },
+    "human_cold_drug_s4.npz": {
+      "DrugBAN_prediction_sha256": "2e6aa2114bb867e2091e40610a50d17cf04b23f2133d0d98166adbbdfe797975",
+      "reference_score_sha256": "bdf484ce5acb1d563c8931231d23cca2d3f7a500e2c47ab937f1a8c68aa8db59",
+      "lr_prediction_sha256": "5a5b5d7eb50fe86471618773396c0555d9c7cf6b67aaf1f48d8fd755e0f534a9",
+      "gbt_prediction_sha256": "b2b240cba1f98428708659bf353de6b1896c05149891344c0940d2478faf3131",
+      "esm_mlp_prediction_sha256": "95b513eab2cab0498c13589b692cb70f21bcf85d9d56722b0b43466956742f62",
+      "packed_sha256": "e6104e88254d8e0b8da69bc74cabd17e5661d86c8b0b75b9c0b5f488ed265246"
+    },
+    "human_cold_target_s0.npz": {
+      "DrugBAN_prediction_sha256": "3cb39bc9fc1261a7e99cb66880330c014ce8de4991e1ff7d9475e3e8550da151",
+      "reference_score_sha256": "c88566da52044a5a79afdc8a7ecbeb9578fdd991b6f0490f5ba69575482d8780",
+      "lr_prediction_sha256": "ad363b9f7b5270fe133f486090139132d1e25bc1d01674d5d2746119a1881776",
+      "gbt_prediction_sha256": "1c8334cb02941f80c4d1540578b7f35f97d84202fb9f15f59bb52b74a598e152",
+      "esm_mlp_prediction_sha256": "9f51e5af8bbfc1b19a44c3c88c7909c1740f601dc45d25824e2b7c3e4e43e798",
+      "MolTrans_prediction_sha256": "5bc6e82ac412e4da7dc32f06b226c7494a9423448be65f88e9f2587e0dfef23a",
+      "packed_sha256": "5d4689ef3352a41bd08ae1985048e484721ff62e9e5963343a204fdde169bf4e"
+    },
+    "human_cold_target_s1.npz": {
+      "DrugBAN_prediction_sha256": "8b200e45956f52cafd500c7d70b5bf36727e7ef3d1b5c24789161417eed87489",
+      "reference_score_sha256": "cac206ace51c2a48932b7c3a623c0b0d93f58f75c4d9153673ecfcc402f67a4a",
+      "lr_prediction_sha256": "ecf416483f8a8497dd6d479a0d597b31e18768d67bcb6cb6306fa964bfa172a8",
+      "gbt_prediction_sha256": "c9beb1f1a0245ae5dbc817a4139392833877975bf03d0a1c9ef440fd9159bae2",
+      "esm_mlp_prediction_sha256": "bce7dbb926a6e213d008a6128bfde2aacda0500ce35c1d5c3be628539e33f653",
+      "MolTrans_prediction_sha256": "1bb0db94b7c9b5031775e3604568f5a77bd6c91c83b9424e063a27cae856a9c7",
+      "packed_sha256": "f27f4b7c616249746347b63a204fa7e11a57278d42344d4f945403a6fa66204d"
+    },
+    "human_cold_target_s2.npz": {
+      "DrugBAN_prediction_sha256": "7956d0a29afa08315e96c48eaedff35450c8452fe52d31237ba9cd80a1fda2b3",
+      "reference_score_sha256": "75b864221e1c9de56bb1b44be437c47ff2ca8d0e1e464b6df27dce7f98dbf551",
+      "lr_prediction_sha256": "571818c2cc826c7c5034a64830ab1fe3b7ab4f6eda7dd4ce4d667422071a7663",
+      "gbt_prediction_sha256": "2d3548927e4858b11e685801d3a669a2d02a145a6e0d2162fa04e6e70f880867",
+      "esm_mlp_prediction_sha256": "9c49c751a80bc20933295e65f5ec6fc8eec7d6654718a07ae42447c0c5883ded",
+      "MolTrans_prediction_sha256": "161c1a377f4cf396fda3c2704e0859518e16b8cf3034d51871a47edad0d20afc",
+      "packed_sha256": "aefcfe96cd0af4da80886d5ae5e8c13ff8c6c32175745d69e5320de7c1a0718e"
+    },
+    "human_cold_target_s3.npz": {
+      "DrugBAN_prediction_sha256": "46342865eea406c52f84c44c518a786222394307e12c1a41a5a88a46aa8ff7f0",
+      "reference_score_sha256": "04d9c4f5793ae77eae9131120792e27900cc215e51fda52b86d5c0a46725bcca",
+      "lr_prediction_sha256": "3459b14598074696daa709ab41a9d740fc6ccc9dbb51fdcfc1f43a61133038c2",
+      "gbt_prediction_sha256": "aabe11ac4a83bec4135e30754703a7707f91771166ab954fa58d42216fc317bf",
+      "esm_mlp_prediction_sha256": "f7e24b6ac000cec9b241adf8be67216972f245d8bf8d713efbe72c48a1ff333a",
+      "MolTrans_prediction_sha256": "e5bc6b1e09833358ad04bb32e4cf921c0826c6f3eda143c6c890fe13d3a9afc4",
+      "packed_sha256": "fe01c08e4f91afbd9d49a56cbe78a98b16c8016663fad6b2ec4e5e3aa63d3674"
+    },
+    "human_cold_target_s4.npz": {
+      "DrugBAN_prediction_sha256": "416895e016e7b0c12aa19c348f11a5ebafb0b639ec1a13ba7eeeb4e64aa9eab6",
+      "reference_score_sha256": "50a6c4b690cdf6488a4bbd8c0174e4ccb1bc7a06503b9ad4bb6e34c40b4aa4d2",
+      "lr_prediction_sha256": "1ce82f8205f16ac419c95cd69ab7e155af71c941f0e5519d9a48f0f27a45a005",
+      "gbt_prediction_sha256": "0fe5728a61233819edf4e4b103609d44c8a61a0c8314116a0926ac3e08288f10",
+      "esm_mlp_prediction_sha256": "bebe16a6f63996b5e8710a8f116043d733d3cc894c7fb24454efe311d9a2cea9",
+      "MolTrans_prediction_sha256": "21d68fc9bb1aada6b7313c4c104b40ef4041a259f8c8c6f68a7bf10a2b6069ef",
+      "packed_sha256": "d2ff3562c21d64f4050d3fe69c18ae448a6a4f1a4d63a26a1e7ba9931b67abae"
+    },
+    "human_cold_pair_s0.npz": {
+      "DrugBAN_prediction_sha256": "3703e1c17cf7acdb50228eb61b896e52b2249d6856f6abf266536938188da7cc",
+      "reference_score_sha256": "030f1e737846c6f5f82c868b1d1a539e4f1ccd57c2478fecb3ead092cdd8a98c",
+      "lr_prediction_sha256": "774ee605352531bffacb73c7d9a683d93fcb440ea91855fc826a58781c12cbdf",
+      "gbt_prediction_sha256": "608b44ebf97a6608b1023796a61b87830c2bd2bd7ce8b517dcf72ee7e9249c95",
+      "esm_mlp_prediction_sha256": "657bc05d0182203c01954b5b8e487f334baef360bf274a2ba4b25fb625db1090",
+      "packed_sha256": "191e10701c1fece396d2e4cb9dd4647a6a2b7acefa3b42449757a81e4a79eaf1"
+    },
+    "human_cold_pair_s1.npz": {
+      "DrugBAN_prediction_sha256": "834178ee090234710923227ff00b07560ad459abd9f02d7cff5b16dbba82fe69",
+      "reference_score_sha256": "3cb003006b8f08a7fdfc4a2190e7f92203e30efcaf7129699d78dab308ad8dc8",
+      "lr_prediction_sha256": "25bcecf950137c5d214487cd902ad176786e356653fbbc1f4fb95b24cbf0e49c",
+      "gbt_prediction_sha256": "e29f131cbe6f10e68af4e38bb096ad721f6d79ce959a0c57a762295bbc0aac89",
+      "esm_mlp_prediction_sha256": "4112affa4c3b95af0c6efe8f1407849de6b4c947b2b22bd2c1739602c9c7ca02",
+      "packed_sha256": "aa5af747fa0ced0b547fdcc052d2e00a66de20f3ca2c3638da667d1f8f3e7b7b"
+    },
+    "human_cold_pair_s2.npz": {
+      "DrugBAN_prediction_sha256": "c4024a35c047647063b400d29ffb782294012db484e03e31490dfe63d070e9d4",
+      "reference_score_sha256": "33575405cec4ab668bfcf9c7fe66c776b986acb6f7e3fa5019537eee9d694ec9",
+      "lr_prediction_sha256": "60d22356f4f94383a608f8a73d73563bc29ea9e8989c4d198b05fc8812545f8f",
+      "gbt_prediction_sha256": "d7d210255adddca19b06193b216cdc5983f0e470deeb812cf3449e2d20ee9af4",
+      "esm_mlp_prediction_sha256": "2c09a0ca90db069a38c79f9724a9db0da610df021cdf3d63a72d199112f22899",
+      "packed_sha256": "0620bbe194d61feab968256d9c0b9826b93f2549ba12c0aadfb9ae5977f9c466"
+    },
+    "human_cold_pair_s3.npz": {
+      "DrugBAN_prediction_sha256": "554a0363a0266958bc878593e096f1c38b400f477f04754664246510046c2cd3",
+      "reference_score_sha256": "5f3ca5ed27e053ddcae6024c110ce3e7f7f5f484d0d61f9990be2740b37a5405",
+      "lr_prediction_sha256": "49f93a58e10224f2af8fbf0a9b3d0db63fd893ef81fd58386a667315d6b32a03",
+      "gbt_prediction_sha256": "56033be1516869a877f88c8c102ce4b0e396f6d765a4faea563f246b77735c9e",
+      "esm_mlp_prediction_sha256": "94e0ca9a47dce2c1e7440dc141020386aa8383dda21c4331118bfcd65a90c5c8",
+      "packed_sha256": "304eb1f12cb88e027416ff1bd674cb35c6996893e35c846ddf19cda31e6e655e"
+    },
+    "human_cold_pair_s4.npz": {
+      "DrugBAN_prediction_sha256": "1acd95b8807c5d61ab47e24149703c867248f9f5ba8119ba476bff0b462a1e18",
+      "reference_score_sha256": "51c5e55900faf2c93713d47538aad6ee434f3f8f391815152ba4304e3f4fcb00",
+      "lr_prediction_sha256": "d6030f55a13d17d5e65ba013713556a55efc5b15ec54e5b36051a20854eaab2f",
+      "gbt_prediction_sha256": "60163a88594640c0b43f6a9b4263659606772ed74d8ed1dcc5c81f4dff8cc599",
+      "esm_mlp_prediction_sha256": "ffbf6670158c9270737e97a756a067a90124ef12009fa21c6c2c3e07f644b274",
+      "packed_sha256": "8d4a7334071669dd3771d0ae57a97936676b398405fea8d9abf9471bd6be74e7"
+    },
+    "celegans_random_s0.npz": {
+      "DrugBAN_prediction_sha256": "edbf7e408fe7672e272d30e899e122abb4c193dbfe632596ff3c0adefbeaad89",
+      "reference_score_sha256": "bfe0a6e53a7164a7fb44ea7b094e8855226494f1413aae75557da7be9abb34d2",
+      "lr_prediction_sha256": "1a492bbb969ee80ab1b14bfa724728527a8e6701bef75be4ab6ffa20161ace16",
+      "gbt_prediction_sha256": "8d09075b9fb61431ed8d3d889cbf3904fcb9f500107ec65b963264df75202a2f",
+      "esm_mlp_prediction_sha256": "65161415b768dd027c5db41b7e8982ca1776b652152a7c54a86bb987605c42af",
+      "MolTrans_prediction_sha256": "07d1bc1b55dabcb62eff34d6b602d830f38fa8b9e845cfb5b3e4fc9aa133acc7",
+      "packed_sha256": "cab0284176184062426e4dae07aa0059c46b3772b4cd22b87c85cb3a45635100"
+    },
+    "celegans_random_s1.npz": {
+      "DrugBAN_prediction_sha256": "d95a03038c826bcbf2ae85bdad0cb34bda1dd894b7bf88e38550e34d65f9d415",
+      "reference_score_sha256": "4ddc4082c147326b430e6a03dca9539f0df5477b24fba0b88195df8d1515577f",
+      "lr_prediction_sha256": "613488d3fbad31daeaa66d7cdc5ea5ccf278cea4fb0e6f90053896b102363eb0",
+      "gbt_prediction_sha256": "8ae76b84deffd51e0a84329e104c671eb858aee0f81e5dcb1ded8ecb89e7e625",
+      "esm_mlp_prediction_sha256": "58e1b6786e1dfe90b8c734f5e2fd63c958185fb73bb8c83a55d4d1164e3c15a4",
+      "MolTrans_prediction_sha256": "974aa5c6fa586e5ee9740965f0d2c6e34ef8a532b955d72ba166d95ac958e979",
+      "packed_sha256": "d3f8252cddff1242667ae7baca0d71ee88340e0aaa4dcc57010150aa870a1820"
+    },
+    "celegans_random_s2.npz": {
+      "DrugBAN_prediction_sha256": "7aa1ab6486e3010a519036a520cd807f2a949766bf2b8f8fd62c59f5b4ea29a7",
+      "reference_score_sha256": "91617120307b9a44d644c6cb0f8c0520625c2594b8cbacf7ce88e13c8c6b3061",
+      "lr_prediction_sha256": "03acb909fb08e5d9b592b84953c1b1f9a531fcccf6ea0a456a4fd44886fbc417",
+      "gbt_prediction_sha256": "6c63dd3e804f198a48ceccd51a6719a72ba0d416e948298de6136fadde91d175",
+      "esm_mlp_prediction_sha256": "76abf881074887a39b698b5e2b211e014c87777cbe04fd92dfd51e991716e421",
+      "MolTrans_prediction_sha256": "a79bac0b0cf210ed9c2ff82379c249729d3872cbe1fd0d916556b11ea81313f3",
+      "packed_sha256": "adebd2f0335b6fcd5bf932b64fa0d2249a5759698b071f1dcd9b60ae5b7cf4ed"
+    },
+    "celegans_random_s3.npz": {
+      "DrugBAN_prediction_sha256": "e8701e5289a0ebc6ab425205bf5ebfd0dbef1d241b4a592c744ad84fa1942105",
+      "reference_score_sha256": "f6a71b86ef019d7ef67a484f0ceee35a34a728a604c97fcdd7f896c97c283602",
+      "lr_prediction_sha256": "a23f5b68230a051471610c6f1f4819bcca18d1dce8f0380ffb8631a2f1aa5f45",
+      "gbt_prediction_sha256": "3241d67424443c24b3164aebcef5d0f313f230393e4b08e9d3faa5cc5fa085e5",
+      "esm_mlp_prediction_sha256": "b3681e81e84a3d3cdc7cc7267788639d195d984dc4cd3920e956b47fa3eb784f",
+      "MolTrans_prediction_sha256": "4c90f630655a4ac1d694451abd0d0aebb32d567cdfc86c4bf320414290d0d41a",
+      "packed_sha256": "b5fdbc3216609700f0337fb09a057a3c8d88c1fd614e97a5bf5c561f8e6685e4"
+    },
+    "celegans_random_s4.npz": {
+      "DrugBAN_prediction_sha256": "8c7c2186feaa6bc0e4003d8bf702a10dda46ae8082b17f7bc9553e1b2eef368c",
+      "reference_score_sha256": "12e9c1227b0d2095bb373d8f3f3b7c6e5f91ee0138a9e7c6c4fb84a17be9b784",
+      "lr_prediction_sha256": "513d99d02d944c8ad5722cfabb7e8de65ba5fc7d5840426641efbada68181b64",
+      "gbt_prediction_sha256": "d08a62408f028a5ba593e9c02005ff9ef32136a54dce0ae86af50a27d012a81b",
+      "esm_mlp_prediction_sha256": "1fd40ffcbd4945764ee772944a0b436e436cbe3844f833994362f23f4614d5b3",
+      "MolTrans_prediction_sha256": "14ededeaa2d996c75f0988c84365a5a68b9ef83a4b42572456ddf8313ab74187",
+      "packed_sha256": "10f3e5ad91fb1e12d77bf956ca6a04d8ebd6aae6fc710d9459c9a680dd331f41"
+    },
+    "celegans_cold_drug_s0.npz": {
+      "DrugBAN_prediction_sha256": "5a99642d69c316960ac733a35be63beb73e712e0693d8b8489d4c776fb48b16e",
+      "reference_score_sha256": "d217e45691a2598300309acbde69f7fdfca05ad62e879d0aa39757d7faaafd14",
+      "lr_prediction_sha256": "c48c5f680271d2ccc1e62c1fdd83eff3434e20ea99f5cf83365f26db8f8f156f",
+      "gbt_prediction_sha256": "6939290c5eaccca1cd8bf67079b7f2e4e73a3876c4460ab8e1a88ea57c6339b7",
+      "esm_mlp_prediction_sha256": "d9b3ce83f862995b22fcf9e8a1c20ad6068654c6648afdab737ae3b7b1f1ba69",
+      "packed_sha256": "865af0de133b3d5ee254537720299ce742ae4fe5865dea61e71596b28a0a89b5"
+    },
+    "celegans_cold_drug_s1.npz": {
+      "DrugBAN_prediction_sha256": "412185911801bcbd6d37ca50b5a236cad4bc4021f1ed178190b4eaeaf5d5b781",
+      "reference_score_sha256": "2eeb09f75532059beabcfd1634de62c77a1a5b5c6f0f7d919f82351bbbd383de",
+      "lr_prediction_sha256": "3b582f3a0d5195139b4318175ec6d720a0023dd2fabf045d6a525d59a4615003",
+      "gbt_prediction_sha256": "b7cbd7c3c7546cb66749460c125db803090c2722ad91f14c67aacfa0b21ad113",
+      "esm_mlp_prediction_sha256": "c600585311f8dd1de3daabd56e85226c38b354f9f59d2c2523547d525f0ffd7a",
+      "packed_sha256": "14d4a380471baaa2eeab726eeede02248409ba375e6d99cdfc4973afa8bf19ea"
+    },
+    "celegans_cold_drug_s2.npz": {
+      "DrugBAN_prediction_sha256": "5e55e9a420be2457f768dd207724006dbf0f32d12824c1fb5dce0f9e772d3446",
+      "reference_score_sha256": "945a8228fdbf07ad3cdb9da60f958bd9648d76589924f2b58bda70e1137a4db1",
+      "lr_prediction_sha256": "bd50f65a5d092adba2d9820c8b11983f0cdf907ed638b10b0da26341b00469fe",
+      "gbt_prediction_sha256": "b20f6b69c5c697d6663bde39017faed897ca96eb754994d41a325bd92fa3b5bf",
+      "esm_mlp_prediction_sha256": "e0a3e3dd7294790fbebcc82f91c96b03540c2c6c07771333533c51f6cbf527e7",
+      "packed_sha256": "290e80f3a1754365577e97234e8b825ceef132c4a722cb8badbc4e6bbb6a7d1b"
+    },
+    "celegans_cold_drug_s3.npz": {
+      "DrugBAN_prediction_sha256": "adea02f2803514f7f9a2ddeaaa1c0536edfb10ebde675204c3170addbc780397",
+      "reference_score_sha256": "13a4db369d6f2db535fd8baddea8fbfe16a0d3f4652ad9de731d107bd065c02b",
+      "lr_prediction_sha256": "8ab5e7a0dbf2bd90ee98c61fe94fd130e1654970532e9cfd5430fcc4531fea09",
+      "gbt_prediction_sha256": "5c7721c5b1b7fcad44c31edc4c7e061b3b6ccbf3a47055dc09d8127a52551a65",
+      "esm_mlp_prediction_sha256": "4589fb3cc181ccda2217f3aac4331d731861d2e4713eb751952c57b794b86702",
+      "packed_sha256": "154a28b6403d83c1c4773fad997a326f5fbb9f8836476729659fce0ebbed197a"
+    },
+    "celegans_cold_drug_s4.npz": {
+      "DrugBAN_prediction_sha256": "60ff052a30f717a8e14353a34c279b1033e76cb35c5f5a6ad10eca5f63c8ee7b",
+      "reference_score_sha256": "8bac0c951f5f115fa2b87265891b0d26d0b72cdd0ff999fdae8d3377ee582467",
+      "lr_prediction_sha256": "5ee7f1cf4d7e14d71f77ed8ebd8071a9117d64c115364d004b218182bf6cf45b",
+      "gbt_prediction_sha256": "4cbf09c287425b9c0daea63fa5d675d3d5445064a47e60178366bb70503d2054",
+      "esm_mlp_prediction_sha256": "b3645ffa31477f47112a83140c4c477af6bc4afea8b31cd66960594c5c174536",
+      "packed_sha256": "6cc7360fb7bce72ab63a7df77b8fdfd1b7af21eeb87ec7b307cf5f0625cba0a3"
+    },
+    "celegans_cold_target_s0.npz": {
+      "DrugBAN_prediction_sha256": "903afcbd92ddf473365b724701e553a0b1328331c8f8f6c99d5926be54524f67",
+      "reference_score_sha256": "ebbd4d37586d66decb1a12424acb5849c9c2a5f6de30acea026de051af699cdb",
+      "lr_prediction_sha256": "4a28c41b63ad14347dcc7be724bddc6e810976970b2ccbbc07b6ecbf0d73b5bd",
+      "gbt_prediction_sha256": "1bed9918b4529dc2708d1b86a6a1fb4b56e3359b4ea18326a0bd19c722897d62",
+      "esm_mlp_prediction_sha256": "cdb5f84a08b42dc76be98d9325500674d87c8c81f38f749bac1e941a4af337ec",
+      "MolTrans_prediction_sha256": "7ed2869d11edf23042168a94c1343649cbda3203ff536cdeb3c67d56204e3df4",
+      "packed_sha256": "497aada13b678a3ba0910804503cfdfb1cbff47d0a133ef65e998011a4683a8e"
+    },
+    "celegans_cold_target_s1.npz": {
+      "DrugBAN_prediction_sha256": "bda47f8562d6cc22b8e361ea4fca77a8b7197afaedc3d12e8adb8d9138b1f515",
+      "reference_score_sha256": "9c43e3f1a15ee8c724a424aa8820bfa0efc75b77270b6f8ebb59ff68788ed240",
+      "lr_prediction_sha256": "84f898eaaef3a6ea0aaa0df55aa1dc973f342203352a67729beed7c220731a1c",
+      "gbt_prediction_sha256": "8d6a45799c3a247621e106cdf98c63ecb4e65ca9ea7a89583300d8b408d46de8",
+      "esm_mlp_prediction_sha256": "278bbce07c0d5e3d608ba1bc93abd03b4620a3602515873a834c33e8fbe044bb",
+      "MolTrans_prediction_sha256": "e8a58723b86a6477e1079f967e8f2d9ce72617f8bbc38a6ac64fa2f0cf65f882",
+      "packed_sha256": "8c6a1a4fec80fed2301b0663783df959d33b546dfe10bcf0194b299d4f5b277a"
+    },
+    "celegans_cold_target_s2.npz": {
+      "DrugBAN_prediction_sha256": "0b6e378510e9cb99cf642c55050d9d5b81e2221261dc90304dc9ea5964582747",
+      "reference_score_sha256": "d97c08bef545baa857cbc2217088b567f6fe282d26c134360e173e788c94f5e7",
+      "lr_prediction_sha256": "51416c5dc22e01b6c77c48bcf7aa05ca4289b2c3524ea432b27fdcb3bbeab5c1",
+      "gbt_prediction_sha256": "b8ca4bc546c35f0f26ec19245319558f69fa5ae16e72571f0de5b69c7a80bbd3",
+      "esm_mlp_prediction_sha256": "623e5feae983f0802d1177650722f34870859e6fb35f695780268f2320408b11",
+      "MolTrans_prediction_sha256": "8f189c647c252e8aac0c304f8f887b6000a00067a9a4a0df1dc008ebb5f6d2a1",
+      "packed_sha256": "2b497f263a02b18013c57300884acc686307fb418f6bc8f6d32d1fd1f1899563"
+    },
+    "celegans_cold_target_s3.npz": {
+      "DrugBAN_prediction_sha256": "3e0968d491504c6aff94e391eb78f48316151f1356f7b248e5fe55b3a42ee9ac",
+      "reference_score_sha256": "6d23299dde04a5dc2cd3e3bda41339da0a321b1f9289e6d442ae3386fffa4ccc",
+      "lr_prediction_sha256": "a574e364fa45454baefbac2712300ae65151e2b3418cffaf48fd2e8e6a61440f",
+      "gbt_prediction_sha256": "a6047014b9b82273b437baf40d26aee146f26372ef8a5c666c4b1a2181f62ddd",
+      "esm_mlp_prediction_sha256": "72853ce3e1916558cd50d6ae7ab396b4ba1c34557fb96375ab946f96d57e32b5",
+      "MolTrans_prediction_sha256": "c0520912e611cae65e6c79e12ca239a1c238cb4aff2cb0de0d449661ca6877fe",
+      "packed_sha256": "5731bdd01cc3655ef8b24f8a1d474ef38b5fa8fe9aefa29c087e17a7663f5d9b"
+    },
+    "celegans_cold_target_s4.npz": {
+      "DrugBAN_prediction_sha256": "382ff12c132efa8a44ae994f44ec8ddeeff1f19fd1440a44991c3e648faceac7",
+      "reference_score_sha256": "73bfc76768c745a8e7e90e08f047a7e32554e987df54bdd3878bfb219e48df14",
+      "lr_prediction_sha256": "3945af8db9576853d4757bc7840e67a5a8add8b9210ad3df1faa7c22541c09cf",
+      "gbt_prediction_sha256": "deae368b8fb5ae4287ae299a45c40e8eeaa74bb135985b5fd720b85dee4cf734",
+      "esm_mlp_prediction_sha256": "800921d07aefaf228ac76e25dd2f5ab136d7f1352c91fc7094adcf30961964a8",
+      "MolTrans_prediction_sha256": "348945cfb8fe971ac48ba11b8cafc6889890324bbe780ac0feaa19ee35ec2790",
+      "packed_sha256": "4ef0bad2c9b15716dd548611ddcff42c7b3d66738f73be3c00d2d498e30ab58c"
+    },
+    "celegans_cold_pair_s0.npz": {
+      "DrugBAN_prediction_sha256": "294c8498835203ed48bc1ae82c1ce81ea19da55df3cb3027bdb63abb65042b78",
+      "reference_score_sha256": "abf495ff544602ef6079abfe7adb0cf72604a4b47876a83b1fd1e039ac6a72ee",
+      "lr_prediction_sha256": "cc1747705264b5ecaa62c62ee8a7f923dc5237526380fa19f67e00186869f17d",
+      "gbt_prediction_sha256": "45453066615da17f8cf0d5c56bc85a2e82f59ce27faaa3b770d9d2b00f8262aa",
+      "esm_mlp_prediction_sha256": "e3ae5ad51bc06b9394efd325d84de3d0d93d1ac421a8d2fed0c983721d5b28e0",
+      "packed_sha256": "a1dcfd4f720da31f98d4e3bacbbf9c5323d921070362eaa25dae4d65478d7482"
+    },
+    "celegans_cold_pair_s1.npz": {
+      "DrugBAN_prediction_sha256": "245fdc9cf3794eb8383877d2e88e37af929ef09a647a1729a4ba799987c25093",
+      "reference_score_sha256": "7d0ccea283fd9efd0ecbcb426a4197f93e4a60698ff6a215e459a1bd7a003aa2",
+      "lr_prediction_sha256": "ba9c3ae27ae3e8bc0db3cb0aad6e67c81a0da69dddbdd8a463e1a804605b96ca",
+      "gbt_prediction_sha256": "6edb09120ed49a5fb067839764f1e8a3ea78c01c9a965ec60bc30d59bbb508a5",
+      "esm_mlp_prediction_sha256": "5e4acd45c8bfa8328d2923e5b3f2e93cc38d370b9b2f25a599bf90ed8aa9192f",
+      "packed_sha256": "041b04047ac4e3a575580f55cc447b886a4378fdbee4e85cdb4e8e06cda71226"
+    },
+    "celegans_cold_pair_s2.npz": {
+      "DrugBAN_prediction_sha256": "e1a4d6b74216f7c6bb02d956d1d180283e3dcd3b5dd6f2adffbda0d3f09d33b2",
+      "reference_score_sha256": "0a6aafffa0f3609cf4736db70de98a1eea798aaa24577188c2043d13f4c48f10",
+      "lr_prediction_sha256": "9e676e6d8cc05f318bec269ca53df0198a9a79b45d3f51afac8a04763e8cfdc3",
+      "gbt_prediction_sha256": "16f82d922d664610ac8b6a2b93adf29f69e17e1fdabd4c1884d9aa2a6e8cdf5b",
+      "esm_mlp_prediction_sha256": "b590066ec04d800af8920fced54b3c51bce74ee4eb0f7e3d34feacb85de8e2c8",
+      "packed_sha256": "cac9484f1b09f49724e69deb5ee53da70bf0c8836d926a553522a2fec8f1272a"
+    },
+    "celegans_cold_pair_s3.npz": {
+      "DrugBAN_prediction_sha256": "6ccad636a9c0745493120b9b0eddda3aa7af13e7ca56f05b1f90452e63712744",
+      "reference_score_sha256": "2f5bc6c2100d276274f04beb92846721349d0a08e97f752934980020202dd485",
+      "lr_prediction_sha256": "84fbc737619299a0f7344a35d33d98c9a42ffe2192f09a74b9679ab1ffaf9bbf",
+      "gbt_prediction_sha256": "5a1e916e683143008a993309b585f3f25f1a0f3f28234d9376fbfdb3bacbe10f",
+      "esm_mlp_prediction_sha256": "ac92bc1191056c19e04d573b0fe5401be910f84181fe222aa920114b89320534",
+      "packed_sha256": "e76338754633980fe468ca1478bb99634f6672c8cc856c735028f235b29f9894"
+    },
+    "celegans_cold_pair_s4.npz": {
+      "DrugBAN_prediction_sha256": "583fe23b17ff5221d5d8ca8b30e161c55720ce3dac10341b1d54ec89a186386d",
+      "reference_score_sha256": "5999a56c45d05f53586462a843eaf3dd06fe89d67a12418dd33dcc123ada729e",
+      "lr_prediction_sha256": "b42192dd127f6eb8bf36ea18c7b191eb4ae350d9545ffe58bf64b5998e2c3f78",
+      "gbt_prediction_sha256": "1201be2dc3dc23028341034ab8926d1b01fa717fab1a08727d134fd3db8d009a",
+      "esm_mlp_prediction_sha256": "3be87176184e5a6b29d0bf45d6350316219d2e5bae2468bdb5a00c64df85fc8a",
+      "packed_sha256": "1e47cf26d6cc01594068c29a7df1e50569546d6237a83d9c65dcb83315c2fc75"
+    },
+    "biosnap_random_s0.npz": {
+      "DrugBAN_prediction_sha256": "3245a67bfbc153cd680dcc188807846a4f8d5662f10447d4e65622effe1ef57e",
+      "reference_score_sha256": "aadeac98ed3f4d93fcd9f90cda6055fb4a876a2db048241773203b41a5d58f41",
+      "lr_prediction_sha256": "fbbcf24203f318682988e53f988b68fb12619809622850262944ff48099dec52",
+      "gbt_prediction_sha256": "7f36f506c8f0f644e6366225363edc4c9dff1ff1a92ec8233f1fc01a6ae75448",
+      "esm_mlp_prediction_sha256": "f6724a04acd3a323dd1784ecb0f417fe8ba326940c01af4de1decae99eb9703c",
+      "MolTrans_prediction_sha256": "a517de7964dca299d05cb1e7d458f4e51c77f1680d21a47446ffa1a1bd104961",
+      "packed_sha256": "9141b85c7960f56e73bf24d1b3db6a9418ecd649f71155b46b451b43494b22f8"
+    },
+    "biosnap_random_s1.npz": {
+      "DrugBAN_prediction_sha256": "a30d522ac5165d0f97316fbfb5cdc450391e1afc72dc783330de53be0c6adf26",
+      "reference_score_sha256": "f75e723cd49167323bb22853f7e4fd42cbc69c85653ddf8df9fbc6837e85eddc",
+      "lr_prediction_sha256": "519de60ccaa43b282f0ce17c107af3966c8e2261c2118c6ff40c2a210395185b",
+      "gbt_prediction_sha256": "4497aada240122c4c0a4c3ef743df163ff6a86af84d5a17d9e4bbcb67b4381a7",
+      "esm_mlp_prediction_sha256": "0f0140fa4878e4ec324a6803d9cebe9b940f061c98306835cc6ec0d3f49b1ceb",
+      "MolTrans_prediction_sha256": "ce8a2f136ed2641d6b865f313be21259078a4eb3832a5300bef67afbe9d4cd3f",
+      "packed_sha256": "f7222466eda3a301d8e8f1c6c28865965933099c9b8375f1f11f18d5d2538b54"
+    },
+    "biosnap_random_s2.npz": {
+      "DrugBAN_prediction_sha256": "3e7b1368411675a82b1f2856ac0875b26010fa0cc92957385f0fbccacbd05de2",
+      "reference_score_sha256": "1bb71e0158ea13016ebd5e3dea70ce33e657673caa3154050c0ecc5e05b31be1",
+      "lr_prediction_sha256": "800936e3543b0e92809892971c5e3c71753e9e9089a85beb78358ad4393df310",
+      "gbt_prediction_sha256": "2eac1b84a10b38c3f5cf4a61b3c98673e76c07c35531e526c71796ba366ba5d6",
+      "esm_mlp_prediction_sha256": "165e22f1e6ae50572dbdf7e27b042ad9f2ef9e78ddd9bdb536f6b9dde625a9ab",
+      "MolTrans_prediction_sha256": "2c4e4c06c36d7ceadb71c69553c56e5745bdbf1e39564e3fd7fbd7bf343a8aa8",
+      "packed_sha256": "54cf3d38a14ee7d98a5efd19644033780ccab8c422f5dfc93ba6a6a71b8f4b6f"
+    },
+    "biosnap_random_s3.npz": {
+      "DrugBAN_prediction_sha256": "5814727728674016e076bbdd2b05859099d997d3c08b12141d03fc13f8d90f48",
+      "reference_score_sha256": "db2645ad3e5f2c3158c13e4dda9ae809657818f61fa765440d0fbaf5e93fc4b6",
+      "lr_prediction_sha256": "6ba26ee1eaf30c675f6e6253146fd4578e0bc0e8f2894f46110439227cfdff19",
+      "gbt_prediction_sha256": "3aee5a35700a85ab295ef783248f4902db18c6b5dd6c0f153a3decfd02af1d27",
+      "esm_mlp_prediction_sha256": "803714b85ab51b03594d5450f0bbcbbcdac514bf4ac123e488ecc05df566ed51",
+      "MolTrans_prediction_sha256": "fba5ef9215a186093bad5a0c9c3cf279f3c11ba5857fac7116fb1a88049e0a51",
+      "packed_sha256": "b3c941f8b172dbdd4093a7ba733f99a061ee4897b5ba85633f7bd85b069f1200"
+    },
+    "biosnap_random_s4.npz": {
+      "DrugBAN_prediction_sha256": "10bd90a3fafaacd94ed08c871145879d88a681c7920072ddacee99d289aced3e",
+      "reference_score_sha256": "d1a2af3a9114c9a78bf4093fda9cb013f078313c552a43ad4b3ac7b20a7741b9",
+      "lr_prediction_sha256": "5d67a42b849784d286f4a2b7f3eef8366ec3fcdfc9ea88cd67cd00ebafc90568",
+      "gbt_prediction_sha256": "0ccf9563e9c6dfbeebd070954f0cd4c7ae55ea8e870b5369d0d0be01ba879dfe",
+      "esm_mlp_prediction_sha256": "ddeeb87d745ce9ec4f95a2368dd6c554d6fe4b488ed7ac8a5e215969fd2a4482",
+      "MolTrans_prediction_sha256": "0fea20534df063118e5c2b28e09796b8a7a8d08e49420fb37a0ad0ea240f5b28",
+      "packed_sha256": "98d2299ae98012ca7992dc1c422ab6d9c4d5f4766fdd7e8ffde7f2b7f78aa456"
+    },
+    "biosnap_cold_drug_s0.npz": {
+      "DrugBAN_prediction_sha256": "2ff99e65c6230a5e3c294e22ad538616f56b4d45bceae601b2b5797fc88c2e19",
+      "reference_score_sha256": "b3bd533dd6ccd0a223cbf47e266d55e3d98b486ed66a5f7f4ef3787196698559",
+      "lr_prediction_sha256": "d42307a1904d2880382872b612de39e3ab6b4afb3f26c0964c3ea6837135377c",
+      "gbt_prediction_sha256": "a88a87d7d07896c6e78fd71d0e0bc4134024377da2d631be2b3e1fff67d1305b",
+      "esm_mlp_prediction_sha256": "d9197fb44e2a6a62a4261df3fe56bafee56f39ca80d6386b6f184c7891e3cc0f",
+      "packed_sha256": "d442667db54393e1008bc0efcd4669139d9e53b39aefd9e75008d002e48f20ea"
+    },
+    "biosnap_cold_drug_s1.npz": {
+      "DrugBAN_prediction_sha256": "eb3fcceb80301f2fc8471900312dc2bbd41fec268c01ef2115b892fdf3f001f5",
+      "reference_score_sha256": "d47ca36b9aa1d5585b19443261355b9d1b631f6e3d2b3e0c2a73334245b82b0a",
+      "lr_prediction_sha256": "b34fdaa0e6a834a07815799558ac4178f640520dc9ba80b7675065462c85f75c",
+      "gbt_prediction_sha256": "beac31d3bd6258071396ae83afaeeb83d8b62e6c53c188ec076e7878e779fbac",
+      "esm_mlp_prediction_sha256": "e1e7c489608d4a426a3ed121b95fcefdb73e414a5020c2433323010f1cb976a8",
+      "packed_sha256": "051f86c49ff5796bb9695a63c504304762f90f204459ba66c4568f80d4d676d1"
+    },
+    "biosnap_cold_drug_s2.npz": {
+      "DrugBAN_prediction_sha256": "c1fa0ea4cee4dfbbeed5b770b451d8e89f8b0c9554550232ba7f91621b38394b",
+      "reference_score_sha256": "516d2c21ef8b6701c388e98f29c2734bc29bf7e6209876d1af8c8aeeb802ec4f",
+      "lr_prediction_sha256": "a400f8d4465dd8af8b1b61f272baf5dea377a6f6b22fae9639d8bad948a153a8",
+      "gbt_prediction_sha256": "3307fdce712998ef93761ebafa8ae3e7a9b66bbae759277097683f2248ac2230",
+      "esm_mlp_prediction_sha256": "4dc2f9736fc640f0e0c1fdb89e6424876189a172e9db0fb9ed386ddc1a120281",
+      "packed_sha256": "3b9562233be203e7b8155707776d77dba5e6e27360dfe48a9037019b3955664d"
+    },
+    "biosnap_cold_drug_s3.npz": {
+      "DrugBAN_prediction_sha256": "b14b0c10b40c5a39043ed04cd4faca49ce06f2d764a6d1c85a9eca0c6bb35618",
+      "reference_score_sha256": "7c6f2aff2fd6b90a636bef803aa1505d265b1ec26eabbd40527e258604eb137f",
+      "lr_prediction_sha256": "f5736b6721b003e5e7ccbaa042d8b89a76bff44a6dc45bb0eec189e1db37f854",
+      "gbt_prediction_sha256": "d408bf124792cb82e38acdf1d4513683169184e94c884548913e569c7ccd60c7",
+      "esm_mlp_prediction_sha256": "2b77d031fc6e8d984ae61308f343568c975cd39bbafd5e8b5b91a0f290ac9126",
+      "packed_sha256": "d1359fc6204cb2b2371ea7b9907ce73c56dd2a879138194bfa11d9e555deca64"
+    },
+    "biosnap_cold_drug_s4.npz": {
+      "DrugBAN_prediction_sha256": "33fd290e2e96da719e77e738704d19107dc67acaeb0cb4fa398b874a85062cbf",
+      "reference_score_sha256": "e99f4258cb09a3d2535c80f39b366dd4abb7cfead9d7531594bdd9bca3bff39a",
+      "lr_prediction_sha256": "e745cac8c169b598f650c8559595cbafcd2bccb67506e8758fe350a03880abd0",
+      "gbt_prediction_sha256": "6f053ed29323e157c0de1637282406fcade0ee222df90f1426c9aa6c44e8a071",
+      "esm_mlp_prediction_sha256": "3838ed9be5b10cac23b249c951611a357fe07be48a799250995057594bd802a1",
+      "packed_sha256": "5b450bbbd046679c8e80fae73376e30f3e5b913465729e9e2787140e5a9566a8"
+    },
+    "biosnap_cold_target_s0.npz": {
+      "DrugBAN_prediction_sha256": "9b225515afb1c4c748927fb05a5bef296d184098630d510c95267a4af5128705",
+      "reference_score_sha256": "20d5e7513f55474f611557e55e2ee293a5acbc111762bad115857285665d1844",
+      "lr_prediction_sha256": "0bfbbb6a7f02d01ecdc9e892649fa16d5c5bd70d80604a86725482de4cf9546e",
+      "gbt_prediction_sha256": "d678b0aa2010fb13848c3fe71f05f0dfd1ccc3f48212524a7fe47821f1c43b43",
+      "esm_mlp_prediction_sha256": "a7aae4e35e62a6665c6a4ffc268eb7d9364b723710086bdfe6f8febbc2ac34c4",
+      "MolTrans_prediction_sha256": "d1bc1266f13a1fb452430fb5a63deb064ff495bc1b0bb5582e5328ae4efce60b",
+      "packed_sha256": "4c493573c5ab4074d252ec3fee88ac35a344e4975592d0ea0d8f149afbcbdb1e"
+    },
+    "biosnap_cold_target_s1.npz": {
+      "DrugBAN_prediction_sha256": "dce5983c168b13752b37fb68de2e41e72aa8cdb09265e86719739d0809b4ec1d",
+      "reference_score_sha256": "deced8ebac75b913dabe782b29aad548b9d7a4cf5105acc09536908cfb423c8f",
+      "lr_prediction_sha256": "72f8a9de73229a97e7636d5454714083328e5c87e0ef7ed30a16b4416929c446",
+      "gbt_prediction_sha256": "2ecc0030563497de4b6b4b92127904fd04187ea1a4511bb30aec42227ec018b3",
+      "esm_mlp_prediction_sha256": "d97c774d0dcada5bd3623173052b5836607ec7ccccee079df9430fadd08c70b3",
+      "MolTrans_prediction_sha256": "0333adbdc10690cdc8137a4db658202dbab743c8926442167a3b06046e4fed9a",
+      "packed_sha256": "4fa7584ec980a70733ec7257adc63af872f1ee5b32d2c3b4bed777b84d2db5ab"
+    },
+    "biosnap_cold_target_s2.npz": {
+      "DrugBAN_prediction_sha256": "24b06b166b4e54f7dc92262ca759664078c20c1ee19e0b0aeb319950b9849c98",
+      "reference_score_sha256": "65d0d673c29e9b5aae0da48afc64a136a79afe2e11d83d65e4d49ba55530fcaf",
+      "lr_prediction_sha256": "c67ea617628baec0199cc0d2040d951e9c60381636c552f5bbc36035e6b9c9c9",
+      "gbt_prediction_sha256": "d8bbacca39bf3abd546f0d836c6d2faef141f598f4e1cbad08d9c226ef84e6ef",
+      "esm_mlp_prediction_sha256": "531e8c66e469737b528872c58230a8c9eaeb331e11389c9a9d520371d280a233",
+      "MolTrans_prediction_sha256": "cc7bf83e4bf805b4640753b83fba992ba556ba9cdc279704db91f58989e49e28",
+      "packed_sha256": "d6f39d577444f543071d5a9c62e4d86cfdad1cdaa9bdebc5e5f19fda3e37796d"
+    },
+    "biosnap_cold_target_s3.npz": {
+      "DrugBAN_prediction_sha256": "00b1264f7550f6da5226d9a72069d9ca3ccb9a78b5a59776bdd2d8f5b1951dff",
+      "reference_score_sha256": "6d7a9905f1c83dc4333e738d805dacfa2e54235688f34e5f25b7fc8799b82a65",
+      "lr_prediction_sha256": "a45f4c36b75f2e1e7bd07bc6e0058c8ecf33cc6188877548d8393d849bb27c4c",
+      "gbt_prediction_sha256": "80d8d60b9e7b419ce2027b52e017930b4b93926b76e8077fa19be7375d747896",
+      "esm_mlp_prediction_sha256": "2f35a1a4ecc0b958fff4736c911a328a1da9578bc8291d03bd0e96823f318637",
+      "MolTrans_prediction_sha256": "0e28b25fbf48fabfcce12fcd655e1ae76d9b038c88898e38c09c809ce922cc2e",
+      "packed_sha256": "bbaaf14c7183048b4b6e416fddd3a6002609081376523194828a3029e429d611"
+    },
+    "biosnap_cold_target_s4.npz": {
+      "DrugBAN_prediction_sha256": "a60cbb1d7592fc74472b3f8e94d185efc35427320ab1ed7f317ad9b70c7134d7",
+      "reference_score_sha256": "9df06c611b8edc24fe9796b44b96cf697740f1bb2b226cb0c3e5cdae616cecd1",
+      "lr_prediction_sha256": "6c5f6722d96ee60e9d252e5986a39347a2fb9bada7eecd2f599227939b32a448",
+      "gbt_prediction_sha256": "8b0553225fcf171457963d6d958a2136cf8215890b0a63ca7c73ef6cfb807678",
+      "esm_mlp_prediction_sha256": "f28502aaea62b5665272c8f1fed923c4d2cbd7f2bf2598f9e41562dbc2ba37c9",
+      "MolTrans_prediction_sha256": "a975c9ba77f5daf8063c26652843fbff0ac782b034aa1c28df14a208bec98146",
+      "packed_sha256": "85a75a94a94d77f8e7a01ef38d8bf8ff73cf1cdb44e6ca711b8a004ada93a697"
+    },
+    "biosnap_cold_pair_s0.npz": {
+      "DrugBAN_prediction_sha256": "599ee5cc4e4882b49f980be57df5e52ac6f271f59cca9c85dae51d6b54bc54b8",
+      "reference_score_sha256": "9221aa060a514a38396673dda6d8ac64b906bdff62618b4ab3a460525cc39cf6",
+      "lr_prediction_sha256": "6ff2499e0aa588f10d5f4cf7e517fffe810dc275e1235e4fe8d4048faf874e69",
+      "gbt_prediction_sha256": "f0ddaea038743fa77678f88f0cf69d0a53e4c3da8088deee51732844da17f08d",
+      "esm_mlp_prediction_sha256": "cb85d5ddefbca6b3fe62e430fff5f1a29e950710e13fc879bf5fb7fd14de3b47",
+      "packed_sha256": "5d3769126b09060c1837ab5281c7d8bd9245a9f0f3e5e0b281bf75edfe1e9b6f"
+    },
+    "biosnap_cold_pair_s1.npz": {
+      "DrugBAN_prediction_sha256": "3686c65d89f03d2e94c8f162320a66326a15a7a7df8fe1182e744fbba6859485",
+      "reference_score_sha256": "8c24687535c5073175b3505179f8b46c2c087d367a630863de1c73f3f8a21b57",
+      "lr_prediction_sha256": "8f6b7ebb0d33c918430d001848f0ba0016c3f4cc955e4fb258fbaeb65140105b",
+      "gbt_prediction_sha256": "9a86f1e17db3954ef86d4f3da4d5da1f53b85b945db5f380bb209a30bce68fe8",
+      "esm_mlp_prediction_sha256": "f66441689244c08354e05bb8d3f0fcf5733dc16ebda43433b9c2e123f6017ebc",
+      "packed_sha256": "fc5558a90c9e284ff53bf4977f5e3ae7a994f27048fa306bbf65fd0cd3b2f3fd"
+    },
+    "biosnap_cold_pair_s2.npz": {
+      "DrugBAN_prediction_sha256": "020d83e90e2e67c5f54608391580ba5b9652fdf76089de178547e73c9d3b5797",
+      "reference_score_sha256": "8a0c152e1c4a6bff3de5aadf17b6d4281ebf35a3b5b154b0e536d56d960c4d5e",
+      "lr_prediction_sha256": "19c10231eb264b61c806932d41698da37a0b69ae49b022eaec7ef19809c7dfa0",
+      "gbt_prediction_sha256": "391cf675c8a016864889afb15769944f11c98d010660ce6042ad12b4685a82a9",
+      "esm_mlp_prediction_sha256": "3eebb4d7db48c05cf760d0fa01178f140951f28cfef0c3e72cccbbe91d71c752",
+      "packed_sha256": "a201d7bce593782d33bc4b7fff91d10a36d6ee13d8124d423fed5aa626eee6be"
+    },
+    "biosnap_cold_pair_s3.npz": {
+      "DrugBAN_prediction_sha256": "bde85f0f5168d3dc62efdc90a00cff543ef7208cee014762cbba7550edf2e327",
+      "reference_score_sha256": "095cbda3f84b780efbb134e930e45504ef9eaf412ce7683c4c4c491e90090ef5",
+      "lr_prediction_sha256": "2da185476559fbe97874a8626d4b9c7182c7267d58391a3542f0875fc3821989",
+      "gbt_prediction_sha256": "87aeb989136912e1618dd1714b8b5bbf30dfb975f54dd7ec2fd450455571defa",
+      "esm_mlp_prediction_sha256": "dc06d192218b1db87bf01f7c2beeaee006b7d6ec3ec97a7f5dd5a076732bea42",
+      "packed_sha256": "6e13081a6569b80ccd9557a1d6eed639f0d84b6b11bf89fb8a527bc40d84c7b7"
+    },
+    "biosnap_cold_pair_s4.npz": {
+      "DrugBAN_prediction_sha256": "bd649e147a3ecb46326f0fbce9b8830d317af2bdd4bb02cd2830ebff4adef228",
+      "reference_score_sha256": "e8566802d79b7d863a6b132c136ddc509c063c9280f836636cb9282bf65d38b3",
+      "lr_prediction_sha256": "8c9f95abffb595030e6f42bc7f88a766b4ac216b69d8cb0723c3b674ec7b8114",
+      "gbt_prediction_sha256": "443747aa7bfeef0cff9983cb1e2a2df994758f3e186aa8a742b3a1e7ede65031",
+      "esm_mlp_prediction_sha256": "70318a16f0cde5385a05dd0eabd70b0c06deb69259598b33ee9a4828dda2accd",
+      "packed_sha256": "eba15fcf6bd469a4c5b6a5d55db30f2225e921a611760300d22d67aec222c144"
+    },
+    "bindingdb_random_s0.npz": {
+      "DrugBAN_prediction_sha256": "0c147a0b1f1f9031c68584258422602bc0cb6c007a9c0ec9c2ad677a5d3a13dd",
+      "reference_score_sha256": "d37cf4110fe1184b9af0df7c11517fc763d2e6c59d4e0cfb0daca8683c15ef0b",
+      "lr_prediction_sha256": "40f9a7c6f337935a4baa65d8dad213bde1a9f4eb649a39eb0aa0be1f45cd0d6d",
+      "gbt_prediction_sha256": "edc74439421c5aaf13981b89d04fb5d338e2ed72c029e163ef418ed16e951571",
+      "esm_mlp_prediction_sha256": "673003df2b63068c73f08a34e86605f13c319d99027d12267bcfc11af11f6cf0",
+      "packed_sha256": "fda40a115fb905a5d0a97dd02d5a3d7717ba1ddff2da808f016af321626c2974"
+    },
+    "bindingdb_random_s1.npz": {
+      "DrugBAN_prediction_sha256": "c8ec66bb7f2a32dc2e40039638fe453f543fcea569ad2fc2d82a49d5ac5ca42b",
+      "reference_score_sha256": "593ccf69fb6800a33e19e314cf1b525ceeccffc0f70eab801456ec2f43de50bd",
+      "lr_prediction_sha256": "e5a622efa67ede46059522976a018ed3d615b5d8fd0543a98998a1365e813a93",
+      "gbt_prediction_sha256": "1f1b7e7472abf56f9516786c7e6f71a391d1822b301903f61a96c64afd6b70bd",
+      "esm_mlp_prediction_sha256": "7b2b640c05f2804a77caef88c1e213712ebc749539ce4fb40f31bc8721be3cd0",
+      "packed_sha256": "cc9a11fa5929aaf32689094b36b1099ba156e2c8c2667292afb781dd0ea148d3"
+    },
+    "bindingdb_random_s2.npz": {
+      "DrugBAN_prediction_sha256": "6e01d5581a2132abdea110bc958824a7346450ba78723e9434a73fa8539dc789",
+      "reference_score_sha256": "58e4461e8a7dd98b4417c52cdcacb6ef07388f2cfe64698347a4afe213c34b11",
+      "lr_prediction_sha256": "206bed4eab19b4434fbe1b5071efaa5a4d87e28315c5239eb690c6e2bc39f483",
+      "gbt_prediction_sha256": "4ec3d4e52e96535ae3a0b8e126d0e40bbb5e87c0c869dae62067d32e79d81b85",
+      "esm_mlp_prediction_sha256": "2cbde9b7cd8d6ffce1e8546fcdb7b1f260f8b920e5387bb9c0e98787e8237704",
+      "packed_sha256": "7dd56a66e876e440b1d2e74ed5365275ca6a294ccf08855039747c0e633ab90b"
+    },
+    "bindingdb_random_s3.npz": {
+      "DrugBAN_prediction_sha256": "67dd888686c38f30cd89af99e88cde7bd5fddf52fdd47d81477a0f5306623221",
+      "reference_score_sha256": "21e25b3a6508df16703989971bcccc05f7e9891dd8f2baf73e02426837ab8156",
+      "lr_prediction_sha256": "a4e7f5a26769e3ab2131c9c16bc8f06e9c5aab997b5eb0131969bbcc33aa9eec",
+      "gbt_prediction_sha256": "c7d41c30cc507c8c65f82580558fa39a5d62d3a2f473da73dff51456260cc579",
+      "esm_mlp_prediction_sha256": "0ebd72756b16ffa5e368bfc129bd5550dfff3fe8e8bce94642acecbbbbe291ea",
+      "packed_sha256": "e58ed8dceabfd079d4a078d45c4180159ad3dc0c8731e9f1b83cc913d6e131f4"
+    },
+    "bindingdb_random_s4.npz": {
+      "DrugBAN_prediction_sha256": "5a12a216544a2f450ca9728ceb78547b7fb8c561c8c30cfef5442f7cbf26e465",
+      "reference_score_sha256": "10ac4edc2ddb9f94edd46d98563e67339ef217e2b9651a8dd904994e3ea96378",
+      "lr_prediction_sha256": "6d7b7deb6f5fc2927c30946776bfeee260ca4a5651c649db165be613a9e049bc",
+      "gbt_prediction_sha256": "9c187e2cf617758ae31573fe65feb0114cd02bc50cf91b17d850a5f6099536c5",
+      "esm_mlp_prediction_sha256": "13c113ef243b55b0087b429af995be52cbc46b7e505aacf7822fdddda444c5ef",
+      "packed_sha256": "d6d192dbbc955db489a9219982178460a6cafdb0b62acf01fd8d8f2c15f69452"
+    },
+    "bindingdb_cold_drug_s0.npz": {
+      "DrugBAN_prediction_sha256": "13b3e5a7785ec1063c81f4d96342bd3510d2c1b58145fe4e03af92d15afb4c71",
+      "reference_score_sha256": "98156942b3681db0e4f24bbb29e0689ab7dc7d28f820ff0a6b559e0e457ca8f8",
+      "lr_prediction_sha256": "4a500b143e6a1ec42fcd6bb50d13b754b498408a47559671db1ccc8d5a573f7e",
+      "gbt_prediction_sha256": "0743cb9e4d29e04c23935698fed7772e8a975024448b404d9a51d1439cf1c2ea",
+      "esm_mlp_prediction_sha256": "22cf16f8b6129ea50fe204b777436fbbc013b5828f90d98a1b5bb09c4e93e05a",
+      "packed_sha256": "98f0a0f68e3b6790158d29819b8c249506a5030b4f517276da7506f093401d73"
+    },
+    "bindingdb_cold_drug_s1.npz": {
+      "DrugBAN_prediction_sha256": "f809cbba157df39be0e2770392b021e279a6ccf8276d7df8dea99634278f46ae",
+      "reference_score_sha256": "3d6af86c08e8259d3a69444aa8472d1ee2d1143e96bed3e3f4bc93533f854747",
+      "lr_prediction_sha256": "96f262d905f1ed429d50989341e84587cd9bdd514e00b14f89ed812e3340635e",
+      "gbt_prediction_sha256": "7832f02bfa5ee32ac6359fdea5d19a8a7d116d669ce8e77e7eb640ee6c22fa91",
+      "esm_mlp_prediction_sha256": "012f1f149de4da36ed6be21509a85d0bf2ee2fad27ae0cce61f1f7a89955b9e7",
+      "packed_sha256": "8d132373db2cad82f1f239da6f99b4fc65f2e8b09f30a1aadffae7c203e55d35"
+    },
+    "bindingdb_cold_drug_s2.npz": {
+      "DrugBAN_prediction_sha256": "55724babddc105ae498cedf88cdb9659c13344c72b6130668e22990277e96ae5",
+      "reference_score_sha256": "3d58050c8a54c527d2bf5a898a7903e10fa738b49230fc72a63ffd5587007305",
+      "lr_prediction_sha256": "54f7fc92d113ead042dc8d0964bc4b099b8d23d4108e5a6c8c25a796900c3f97",
+      "gbt_prediction_sha256": "bcfe57dc4576c9ef0287e7b552e52124c5a3e28ca9c6f3dca312b86c9bc373e5",
+      "esm_mlp_prediction_sha256": "9186b968d2f63231920bf4b604fa18cbf0906eb5d1e22e61bffea8557486bbbc",
+      "packed_sha256": "d69f13c40c16bbaaf5ac8aa5062346761a3f6e517814ee25f8eb9ec9d05f83ba"
+    },
+    "bindingdb_cold_drug_s3.npz": {
+      "DrugBAN_prediction_sha256": "9c27265a26a61dce4b7c13bafbaf9720aef02712049c5735ee8da32c20392764",
+      "reference_score_sha256": "3ac5e4d6d868a5b5891ea425305aa1159adadf17d39be218c3dd5cb5487006ec",
+      "lr_prediction_sha256": "775312ef891347a0b4a8344f5d9f9e8dc94a7ce860c2cf60d59826d6c0d10596",
+      "gbt_prediction_sha256": "456aacd8e33f39ef06da03c8476d9b0cbade2fac5931aa891df7af25609952d3",
+      "esm_mlp_prediction_sha256": "de6901ace9c31a4aa7cd39c3fcde789f337686bb27ba056fb051d493cfb16178",
+      "packed_sha256": "977f03aff2a0508c8425ee4ed10e546012d02099906936b35d7bf0ca921d7891"
+    },
+    "bindingdb_cold_drug_s4.npz": {
+      "DrugBAN_prediction_sha256": "b928f2a0bfcd4d7feb437ed43e84da18603f3e225be7a88298ceef4b4075dac6",
+      "reference_score_sha256": "01905f10cd5dfefa978978a284f14d392d72615f3102d7f4c0253b9e370460a6",
+      "lr_prediction_sha256": "c10f8a8b01bdf4986de9e3377452c5457c5330bb6311d52da4b926442217a83b",
+      "gbt_prediction_sha256": "02f7c086939446b097a8759f28a68bde5fc6e70833c1618ad1f324d36e8cfe17",
+      "esm_mlp_prediction_sha256": "7b23be7efe5c84b8006575564bfae565023aa2901ff76187b156d5da95ca2119",
+      "packed_sha256": "84b87bf8666e9049f7eb9830f788eae5b08e814dd4ad945718fc7ad10e09a5ce"
+    },
+    "bindingdb_cold_target_s0.npz": {
+      "DrugBAN_prediction_sha256": "71e382857dc330650f714ab39401282b17459c2d70e4159b22e2a2a147b9921f",
+      "reference_score_sha256": "fc180b84746db64df3ae353ebd9be14f88fe9ef27e94cb0858693caed1bc2ad1",
+      "lr_prediction_sha256": "2d7e2c8f8bab1cdb6fb9bacd2dca676b5760c8016231838928da7000f6f8358b",
+      "gbt_prediction_sha256": "8bd8cf70f8e841db443baa63fa7164853d3509421e07c42dae50b1bedf76f572",
+      "esm_mlp_prediction_sha256": "84ddd4775bf809df8af99620d85625a0393f29652c1a994084417c836ad14f56",
+      "MolTrans_prediction_sha256": "24c29badf1236046433727464b303fef1f79eebb6a87b44e9dab054af75370ac",
+      "packed_sha256": "ace4c5438721589181851e81011d351bbe8e60d933e52e7c34415d58d1c724a0"
+    },
+    "bindingdb_cold_target_s1.npz": {
+      "DrugBAN_prediction_sha256": "275e1c493938fb414ff9ba3e99cd89ab8a6b11c965e529b6ac2f2f2a1cdf66d6",
+      "reference_score_sha256": "7122092274b2e1251058915ebc49e2a74c0fc37250cf7ff16f24aa931099096b",
+      "lr_prediction_sha256": "1046ecf1be2ac2b9418b806f568fc2565c57bc12d8511930d9d84212c6da5240",
+      "gbt_prediction_sha256": "705c8d6bdd11f51610152c64d251baba5a1bb2adcf615f79c932e6c0f736f9b7",
+      "esm_mlp_prediction_sha256": "6e83a1134a59b8a4a7a85dba59f7563eb13a72a86171a1e0786b6a6833fded8a",
+      "MolTrans_prediction_sha256": "f615ceba8f41b70365c1466a4c4fe8be45e7a6a2c6fca6457ae750d5e66dcf6c",
+      "packed_sha256": "877cb47d8b8b5e04304edc0233f3e1cf43ddadd6fe5a706e5a08b955f918c52d"
+    },
+    "bindingdb_cold_target_s2.npz": {
+      "DrugBAN_prediction_sha256": "211903436a420b12a6bf27d39262c6cf1f287fd79804fa9f380835dca1c540e2",
+      "reference_score_sha256": "c93c7f15f1a348ae7451e683027a7b48570e073a8ef34b9363862c2d2e14368c",
+      "lr_prediction_sha256": "0e8e45f5bd8111f910144086532e690b1e3cafd5e4a9bf85c6058415979b84af",
+      "gbt_prediction_sha256": "a9b7bfda9c32a0dc41d4fbad3bbecfeb86e8a723a299e1304fab7c5c15475d25",
+      "esm_mlp_prediction_sha256": "a5a707e7f34f6d62b4e3fd889d5e3e242754edd9347d9bfeed0c01637993178f",
+      "MolTrans_prediction_sha256": "d04ecf224d8d636520079b154f6a606764036c2f70a7689d306b44c8cfbc2831",
+      "packed_sha256": "1ce6db6749207beaac096645ba471cb502e6edc90578774d4f10bff07c46ba56"
+    },
+    "bindingdb_cold_target_s3.npz": {
+      "DrugBAN_prediction_sha256": "e590f208a57d611ac821f6f46945f9ef4bb741360775a4279f0c8432526555fc",
+      "reference_score_sha256": "1801f891ad204f561f716429df5ed0ccdb90b44505071efda885ac0c836fe16b",
+      "lr_prediction_sha256": "94e1c1b3ebec30448b63b9cbe7cbe93f57f0e16c7f0d69c9fe434c8bf0ad6106",
+      "gbt_prediction_sha256": "53075a20232a984c5da4ca44f33a1b7abcef9b3065b1bf854b72e07ee8df33ce",
+      "esm_mlp_prediction_sha256": "c9227c27ce5804f7a8f7b0fa172f9a7d9bab4d55c482c17f71b1e2db5cf6d391",
+      "MolTrans_prediction_sha256": "61bb004dbe30f0b985451238648801563d19116ab0c2e430181b5133e1d941f0",
+      "packed_sha256": "3487fb518a18b9b654781afc3ed0aec6c9212ed08dd9f66b190ed851a28e6d6e"
+    },
+    "bindingdb_cold_target_s4.npz": {
+      "DrugBAN_prediction_sha256": "72f98a8dd14bc950479d9f2a56960c3ddac20be5524eabde61d63f8f9c8b9a56",
+      "reference_score_sha256": "feeeaab869830df91aac382e43d1355dfd24548120f30f766442758b673c4c37",
+      "lr_prediction_sha256": "171ce7fbe92555af0d17ce6b57cd39ff58173f75abb29191908f38e3f47dbf09",
+      "gbt_prediction_sha256": "26f10631b74ea99a36d338061be51d12e07af3c4a778ed7b970e3baffa0ff506",
+      "esm_mlp_prediction_sha256": "9eabdda9f4bb2b8be61d26d17e1a1e8fb4cee1fc4a655e2c3e2862f3f5722e28",
+      "MolTrans_prediction_sha256": "b27358fed57a19b795d9f30438527738afe6e5a7b700b641d855dc51af7280ef",
+      "packed_sha256": "6a11d3d3ae6c3b6fdb38d2d7975eedbdabfe4b0dcb0d9e5be84f3765858bbe64"
+    },
+    "bindingdb_cold_pair_s0.npz": {
+      "DrugBAN_prediction_sha256": "f0d03745da8216b510161315e9ce5347264d6d147b27592543f8c5aa7b56a43e",
+      "reference_score_sha256": "5c7fe7aaa80bbab4538360b3d0f52b17ea7d8e84bd454d7ef334cbeb5bea6fd3",
+      "lr_prediction_sha256": "1410e8a37e06557d6efde157a213748d1661aa55451d84284addcba545d827b5",
+      "gbt_prediction_sha256": "11b6342146499e3d349b05bfbee8e1f9df92c113b8f8a65dea21a49122a19ca3",
+      "esm_mlp_prediction_sha256": "e6b9aa4cc694ede10ecf2e333ddc0e40cd3bd0066d586b94375085ccc8a80b32",
+      "MolTrans_prediction_sha256": "f85d3625be4c018014e623bc439cde2385948187dccc36d4fbc16ff86ad18b0b",
+      "packed_sha256": "2ba3634995598e04365d9e80d8506aa055661ace92438951da495882503d03f6"
+    },
+    "bindingdb_cold_pair_s1.npz": {
+      "DrugBAN_prediction_sha256": "ab33ce698b6678b92e4a340b38c20a4d0faf385263bb99fe38fd474259857571",
+      "reference_score_sha256": "8f5d8552e9dee56773ce1c33bb7251e138294bfdc183653a012f2c1d2e7ea2ff",
+      "lr_prediction_sha256": "eefb55fffb7b3715b6c531e9ec22131b01fa033fa64ccd0141adebb7fa6106b0",
+      "gbt_prediction_sha256": "02ef229c9aef16ad8a795ad78efe86e86a75ef86f0ab9ce8127335404705b835",
+      "esm_mlp_prediction_sha256": "aace31fc54be39c6b4d6fd37ae2ff18034d20b9e0e243eb87376fa6c140bfaae",
+      "MolTrans_prediction_sha256": "0274ad32bc4849a6da0746b56603e21523ea019b7dae334445730aee99891f4a",
+      "packed_sha256": "eae8221e65a3fad2bfd4e391248fa02c16d39274c4ee8580a62482eb919365ed"
+    },
+    "bindingdb_cold_pair_s2.npz": {
+      "DrugBAN_prediction_sha256": "7cbd98ea3543223627480f1decfd2e846ccf89e38a830bd24a2c1c464d5239fd",
+      "reference_score_sha256": "4320a10559581c5478fb8c5f1454cd2fbeae6cee359fa4823d40f5b35a5191d4",
+      "lr_prediction_sha256": "91166616e7daa6e2142da7968fd7cad8a9fae5d2b3b7870151683b39cb4a2f2e",
+      "gbt_prediction_sha256": "f7322b4e1e19e425822b5b931be42b9ac925b0b32b56f4c0b07e69d9fe8022dd",
+      "esm_mlp_prediction_sha256": "7cf5e54556310347a1c56306905b4f8609158960b52a7d74ecd20c26e2c75d1a",
+      "MolTrans_prediction_sha256": "d47f823aa498c602310c84c17307e5728fe6e865dc43aa286d057a6e38a12b48",
+      "packed_sha256": "aae42190e3caa165376a9c6e488a60cbd702417a069490bb9d39fb5ebbdb2db7"
+    },
+    "bindingdb_cold_pair_s3.npz": {
+      "DrugBAN_prediction_sha256": "ba4edcf5344d54f3e70bd5764197df6d9e85903d5c1e3188e936021abd5d6ba2",
+      "reference_score_sha256": "77a9355aa3b0a7adc0466364ddbfaa8b91363ecf59c9ca0c0d7ad75ca21cc69a",
+      "lr_prediction_sha256": "e10481c5e0c4d78f0a9ba8027b0b9fcaa2051b276e14e6e64057a99813f89793",
+      "gbt_prediction_sha256": "301d4a4aee7ebaa0c3e825436c5e7eccecb91398c356faadbf1bf8f02f9e18a7",
+      "esm_mlp_prediction_sha256": "d229cfb74b19aa71e70ad91d93a3f1f61daa2d9c693ba984f296fead71cfbb38",
+      "MolTrans_prediction_sha256": "dc71038c31a04603d5a978687d28173bc054cc0425fbf7c7387cdc0842d2daf7",
+      "packed_sha256": "3fc15ebdfce81e5426be47bbf7c00141e8411a58f9f1a42a7062f104e7270202"
+    },
+    "bindingdb_cold_pair_s4.npz": {
+      "DrugBAN_prediction_sha256": "9b8640460e4eb5041e44e6e88d26d61352cee803aa84dafbc3b463a9e4cf41cb",
+      "reference_score_sha256": "b03332621581ead6cc4f8bfcf83357eb80ea34cb94e9474cd6f7b990f844e0fc",
+      "lr_prediction_sha256": "17fc6ecd2fe29c1b6098d03eb6abfba5e545a1a3b323e67d0437b906fefadcee",
+      "gbt_prediction_sha256": "8f2812836b449fcd63478ff6aaa08d56df189ccc81651d9ed19229362369c28f",
+      "esm_mlp_prediction_sha256": "5004abef3fd9fa6a02d1aef17df727103bbd6fae483c4ac93f14d7518465403c",
+      "packed_sha256": "4d99de278de3ef6074e76c8f39021d50167262580316d490595adf927c09387d"
+    }
+  },
+  "missing_MolTrans_scores_are_not_imputed": true,
+  "PharmUnit_pair_scores_unavailable": true,
+  "arrays_are_derived_not_source_archive_extraction": true,
+  "scores_preserve_native_saved_values": true
+}
