@@ -30,6 +30,7 @@ runs/
 build/
 dist/
 *.zip
+!reproduction/dti-frozen-scores-v1.zip
 *.tar.gz
 
 # OS and editor

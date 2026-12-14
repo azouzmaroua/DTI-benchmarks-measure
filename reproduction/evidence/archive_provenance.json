@@ -85,5 +85,7 @@
     "human_random_s4.npz": "9f32331f51cd0c0eed853cfba35321bf437236526428ae31ded5c881d5d8358a"
   },
   "source_archive": "JBI_DTI_Replay_2026-11-09_v2.zip",
-  "source_archive_sha256": "d1548c28020b5ca4e863280613357471aeb9058c47b29d09c3245ab7a77b9652"
+  "source_archive_sha256": "d1548c28020b5ca4e863280613357471aeb9058c47b29d09c3245ab7a77b9652",
+  "reviewer_archive": "dti-frozen-scores-v1.zip",
+  "reviewer_archive_sha256": "256db1c5165c6f4347731e119f635a30aacf3a990214d1974a85fe27e865f03d"
 }

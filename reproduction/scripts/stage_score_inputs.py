@@ -1,4 +1,4 @@
-"""Stage score packs locally from the author-supplied frozen replay archive."""
+"""Stage score packs locally from a verified frozen replay archive."""
 
 import argparse
 from hashlib import file_digest, sha256
@@ -17,8 +17,9 @@ def main():
 
     provenance = json.loads((EVIDENCE / "archive_provenance.json").read_text(encoding="utf-8"))
     manifest = json.loads((EVIDENCE / "score_pack_manifest.json").read_text(encoding="utf-8"))
+    archive_hashes = {provenance["source_archive_sha256"], provenance["reviewer_archive_sha256"]}
     with args.archive.open("rb") as input_file:
-        if file_digest(input_file, "sha256").hexdigest() != provenance["source_archive_sha256"]:
+        if file_digest(input_file, "sha256").hexdigest() not in archive_hashes:
             raise ValueError("Replay archive SHA-256 differs from the frozen record.")
 
     packs = (
